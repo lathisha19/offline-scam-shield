@@ -1,0 +1,721 @@
+id,modality,content,language,label,category,source,template_id
+lot_hi_1_14,text,Badhai ho Ekapad! Aapne Rs 10000 ki lottery jeeti hai. Claim karein: http://bit.ly/wjcWbog,hinglish,scam,lottery,synthetic,lot_hi_1
+lot_en_1_3,text,Congratulations Yadavi! You won Rs 10000 in lucky draw. Claim now: http://axis-kyc-update.info/login,en,scam,lottery,synthetic,lot_en_1
+safe_debit_en_7,text,Rs 50000 debited from your SBI A/c on 03-Dec. Available balance updated.,en,safe,none,synthetic,safe_debit_en
+otp_hi_1_23,text,"PNB se bol raha hun. Rs 50000 cut ho raha hai, rokne ke liye OTP 933510 batayein.",hinglish,scam,otp_fraud,synthetic,otp_hi_1
+lot_en_1_15,text,Congratulations Bakhshi! You won Rs 100000 in lucky draw. Claim now: http://sbi-kyc-update.online/login,en,scam,lottery,synthetic,lot_en_1
+otp_hi_1_32,text,"PNB se bol raha hun. Rs 10000 cut ho raha hai, rokne ke liye OTP 700383 batayein.",hinglish,scam,otp_fraud,synthetic,otp_hi_1
+otp_en_1_8,text,This is HDFC support. Share the OTP 368355 sent to your phone to stop a Rs 5000 debit.,en,scam,otp_fraud,synthetic,otp_en_1
+otp_en_1_37,text,This is ICICI support. Share the OTP 227257 sent to your phone to stop a Rs 100000 debit.,en,scam,otp_fraud,synthetic,otp_en_1
+lot_en_1_27,text,Congratulations Veda! You won Rs 10000 in lucky draw. Claim now: http://bit.ly/PZhrYAB,en,scam,lottery,synthetic,lot_en_1
+safe_otp_en_23,text,830729 is your OTP for Axis login. Do not share it with anyone.,en,safe,none,synthetic,safe_otp_en
+safe_debit_en_16,text,Rs 10000 debited from your Canara A/c on 01-Dec. Available balance updated.,en,safe,none,synthetic,safe_debit_en
+safe_otp_hi_17,text,672547 aapka Axis login OTP hai. Ise kisi ke saath share na karein.,hinglish,safe,none,synthetic,safe_otp_hi
+safe_otp_en_34,text,393366 is your OTP for ICICI login. Do not share it with anyone.,en,safe,none,synthetic,safe_otp_en
+cour_en_1_5,text,Your parcel is held. Pay Rs 49 customs fee to release: http://hdfc.secure-verify.info/261,en,scam,courier,synthetic,cour_en_1
+lot_hi_1_31,text,Badhai ho Chaaya! Aapne Rs 5000 ki lottery jeeti hai. Claim karein: http://bit.ly/zHfZyEx,hinglish,scam,lottery,synthetic,lot_hi_1
+cour_en_1_9,text,Your parcel is held. Pay Rs 49 customs fee to release: http://bit.ly/FDISuNw,en,scam,courier,synthetic,cour_en_1
+kyc_hi_2_6,text,आपका Axis खाता आज बंद हो जाएगा। तुरंत KYC अपडेट करें: http://bit.ly/NTJipXZ,hi,scam,bank_kyc,synthetic,kyc_hi_2
+job_en_1_5,text,Earn Rs 50000 daily from home! Just like videos. WhatsApp now: http://canara-kyc-update.online/login,en,scam,job_offer,synthetic,job_en_1
+lot_hi_1_18,text,Badhai ho Anika! Aapne Rs 10000 ki lottery jeeti hai. Claim karein: http://pnb.secure-verify.xyz/507,hinglish,scam,lottery,synthetic,lot_hi_1
+kyc_hi_2_26,text,आपका PNB खाता आज बंद हो जाएगा। तुरंत KYC अपडेट करें: http://pnb-kyc-update.xyz/login,hi,scam,bank_kyc,synthetic,kyc_hi_2
+kyc_hi_1_35,text,Priya aapka PNB account band ho jayega. Abhi KYC update karein: http://pnb.secure-verify.online/606,hinglish,scam,bank_kyc,synthetic,kyc_hi_1
+lot_en_1_31,text,Congratulations Manthan! You won Rs 50000 in lucky draw. Claim now: http://bit.ly/gHvipSF,en,scam,lottery,synthetic,lot_en_1
+kyc_hi_1_17,text,Priya aapka HDFC account band ho jayega. Abhi KYC update karein: http://hdfc-kyc-update.top/login,hinglish,scam,bank_kyc,synthetic,kyc_hi_1
+cour_en_1_15,text,Your parcel is held. Pay Rs 49 customs fee to release: http://icici.secure-verify.xyz/367,en,scam,courier,synthetic,cour_en_1
+safe_otp_hi_37,text,683390 aapka PNB login OTP hai. Ise kisi ke saath share na karein.,hinglish,safe,none,synthetic,safe_otp_hi
+safe_debit_en_34,text,Rs 5000 debited from your ICICI A/c on 03-Dec. Available balance updated.,en,safe,none,synthetic,safe_debit_en
+safe_friend_en_22,text,"Hi Edhitha, are we meeting at Bhilwara at 6 pm today?",en,safe,none,synthetic,safe_friend_en
+job_en_1_29,text,Earn Rs 50000 daily from home! Just like videos. WhatsApp now: http://pnb-kyc-update.top/login,en,scam,job_offer,synthetic,job_en_1
+cour_hi_1_34,text,Aapka parcel ruka hai. Rs 25 fee bharein: http://icici.secure-verify.click/902,hinglish,scam,courier,synthetic,cour_hi_1
+kyc_hi_2_34,text,आपका SBI खाता आज बंद हो जाएगा। तुरंत KYC अपडेट करें: http://sbi-kyc-update.info/login,hi,scam,bank_kyc,synthetic,kyc_hi_2
+kyc_en_1_39,text,"Dear customer, your Axis account will be blocked today. Update KYC now: http://axis-kyc-update.top/login",en,scam,bank_kyc,synthetic,kyc_en_1
+otp_en_1_34,text,This is ICICI support. Share the OTP 228594 sent to your phone to stop a Rs 50000 debit.,en,scam,otp_fraud,synthetic,otp_en_1
+safe_friend_hi_11,text,"Ekbal, kal subah Udaipur pe milte hain, theek hai?",hinglish,safe,none,synthetic,safe_friend_hi
+safe_debit_en_13,text,Rs 5000 debited from your ICICI A/c on 05-Dec. Available balance updated.,en,safe,none,synthetic,safe_debit_en
+lot_en_1_34,text,Congratulations Harinakshi! You won Rs 5000 in lucky draw. Claim now: http://canara.secure-verify.xyz/147,en,scam,lottery,synthetic,lot_en_1
+kyc_hi_1_26,text,Priya aapka Canara account band ho jayega. Abhi KYC update karein: http://canara-kyc-update.top/login,hinglish,scam,bank_kyc,synthetic,kyc_hi_1
+safe_friend_hi_21,text,"Michael, kal subah Nadiad pe milte hain, theek hai?",hinglish,safe,none,synthetic,safe_friend_hi
+safe_friend_en_38,text,"Hi Nitara, are we meeting at Jamnagar at 6 pm today?",en,safe,none,synthetic,safe_friend_en
+job_hi_1_3,text,Ghar baithe roz Rs 10000 kamayein! Abhi join karein: http://sbi-kyc-update.online/login,hinglish,scam,job_offer,synthetic,job_hi_1
+kyc_hi_1_14,text,Priya aapka SBI account band ho jayega. Abhi KYC update karein: http://sbi-kyc-update.xyz/login,hinglish,scam,bank_kyc,synthetic,kyc_hi_1
+kyc_hi_1_38,text,Priya aapka HDFC account band ho jayega. Abhi KYC update karein: http://bit.ly/bKVmHav,hinglish,scam,bank_kyc,synthetic,kyc_hi_1
+lot_hi_1_8,text,Badhai ho Theodore! Aapne Rs 50000 ki lottery jeeti hai. Claim karein: http://axis-kyc-update.click/login,hinglish,scam,lottery,synthetic,lot_hi_1
+lot_hi_2_13,text,बधाई हो Gaurangi! आपने 100000 रुपये की लॉटरी जीती है। अभी क्लेम करें: http://axis.secure-verify.click/689,hi,scam,lottery,synthetic,lot_hi_2
+safe_otp_hi_27,text,593821 aapka Canara login OTP hai. Ise kisi ke saath share na karein.,hinglish,safe,none,synthetic,safe_otp_hi
+kyc_en_1_33,text,"Dear customer, your Canara account will be blocked today. Update KYC now: http://bit.ly/BEkqAyT",en,scam,bank_kyc,synthetic,kyc_en_1
+cour_hi_1_22,text,Aapka parcel ruka hai. Rs 25 fee bharein: http://bit.ly/pXkQTLK,hinglish,scam,courier,synthetic,cour_hi_1
+lot_en_1_9,text,Congratulations Faqid! You won Rs 5000 in lucky draw. Claim now: http://axis-kyc-update.click/login,en,scam,lottery,synthetic,lot_en_1
+job_hi_1_26,text,Ghar baithe roz Rs 10000 kamayein! Abhi join karein: http://canara-kyc-update.online/login,hinglish,scam,job_offer,synthetic,job_hi_1
+lot_en_1_4,text,Congratulations Yatin! You won Rs 25000 in lucky draw. Claim now: http://icici-kyc-update.online/login,en,scam,lottery,synthetic,lot_en_1
+safe_friend_hi_10,text,"Chakrika, kal subah Karawal Nagar pe milte hain, theek hai?",hinglish,safe,none,synthetic,safe_friend_hi
+safe_deliv_en_10,text,Your order has been shipped and will arrive by 01-Dec. Track in the official app.,en,safe,none,synthetic,safe_deliv_en
+safe_friend_hi_38,text,"Ishani, kal subah Jalandhar pe milte hain, theek hai?",hinglish,safe,none,synthetic,safe_friend_hi
+kyc_hi_2_11,text,आपका HDFC खाता आज बंद हो जाएगा। तुरंत KYC अपडेट करें: http://hdfc.secure-verify.click/445,hi,scam,bank_kyc,synthetic,kyc_hi_2
+kyc_en_1_22,text,"Dear customer, your PNB account will be blocked today. Update KYC now: http://pnb.secure-verify.info/431",en,scam,bank_kyc,synthetic,kyc_en_1
+safe_debit_en_26,text,Rs 10000 debited from your Canara A/c on 02-Dec. Available balance updated.,en,safe,none,synthetic,safe_debit_en
+cour_hi_1_5,text,Aapka parcel ruka hai. Rs 49 fee bharein: http://icici-kyc-update.xyz/login,hinglish,scam,courier,synthetic,cour_hi_1
+cour_en_1_22,text,Your parcel is held. Pay Rs 99 customs fee to release: http://pnb-kyc-update.click/login,en,scam,courier,synthetic,cour_en_1
+safe_friend_hi_29,text,"Sneha, kal subah Sirsa pe milte hain, theek hai?",hinglish,safe,none,synthetic,safe_friend_hi
+safe_deliv_en_3,text,Your order has been shipped and will arrive by 02-Dec. Track in the official app.,en,safe,none,synthetic,safe_deliv_en
+kyc_hi_1_33,text,Priya aapka HDFC account band ho jayega. Abhi KYC update karein: http://hdfc-kyc-update.click/login,hinglish,scam,bank_kyc,synthetic,kyc_hi_1
+lot_hi_1_37,text,Badhai ho Samar! Aapne Rs 25000 ki lottery jeeti hai. Claim karein: http://bit.ly/IwtzbiB,hinglish,scam,lottery,synthetic,lot_hi_1
+safe_deliv_en_1,text,Your order has been shipped and will arrive by 05-Dec. Track in the official app.,en,safe,none,synthetic,safe_deliv_en
+job_hi_1_7,text,Ghar baithe roz Rs 5000 kamayein! Abhi join karein: http://pnb.secure-verify.top/868,hinglish,scam,job_offer,synthetic,job_hi_1
+lot_hi_2_9,text,बधाई हो Jeet! आपने 25000 रुपये की लॉटरी जीती है। अभी क्लेम करें: http://axis-kyc-update.info/login,hi,scam,lottery,synthetic,lot_hi_2
+safe_otp_hi_20,text,197627 aapka ICICI login OTP hai. Ise kisi ke saath share na karein.,hinglish,safe,none,synthetic,safe_otp_hi
+kyc_hi_2_24,text,आपका Canara खाता आज बंद हो जाएगा। तुरंत KYC अपडेट करें: http://canara.secure-verify.click/129,hi,scam,bank_kyc,synthetic,kyc_hi_2
+safe_friend_hi_31,text,"Rishi, kal subah Parbhani pe milte hain, theek hai?",hinglish,safe,none,synthetic,safe_friend_hi
+otp_hi_1_18,text,"PNB se bol raha hun. Rs 25000 cut ho raha hai, rokne ke liye OTP 152995 batayein.",hinglish,scam,otp_fraud,synthetic,otp_hi_1
+safe_friend_en_31,text,"Hi Omya, are we meeting at Nizamabad at 6 pm today?",en,safe,none,synthetic,safe_friend_en
+job_hi_1_20,text,Ghar baithe roz Rs 100000 kamayein! Abhi join karein: http://sbi-kyc-update.top/login,hinglish,scam,job_offer,synthetic,job_hi_1
+safe_friend_en_9,text,"Hi Rishi, are we meeting at Muzaffarnagar at 6 pm today?",en,safe,none,synthetic,safe_friend_en
+job_hi_1_14,text,Ghar baithe roz Rs 100000 kamayein! Abhi join karein: http://icici-kyc-update.click/login,hinglish,scam,job_offer,synthetic,job_hi_1
+lot_hi_2_20,text,बधाई हो Kevin! आपने 100000 रुपये की लॉटरी जीती है। अभी क्लेम करें: http://bit.ly/jVNjRJv,hi,scam,lottery,synthetic,lot_hi_2
+kyc_hi_1_4,text,Priya aapka ICICI account band ho jayega. Abhi KYC update karein: http://bit.ly/NGFcZZt,hinglish,scam,bank_kyc,synthetic,kyc_hi_1
+kyc_hi_1_31,text,Priya aapka ICICI account band ho jayega. Abhi KYC update karein: http://bit.ly/hYfjgYC,hinglish,scam,bank_kyc,synthetic,kyc_hi_1
+safe_otp_en_21,text,588694 is your OTP for HDFC login. Do not share it with anyone.,en,safe,none,synthetic,safe_otp_en
+kyc_en_1_29,text,"Dear customer, your SBI account will be blocked today. Update KYC now: http://sbi.secure-verify.xyz/132",en,scam,bank_kyc,synthetic,kyc_en_1
+cour_hi_1_15,text,Aapka parcel ruka hai. Rs 49 fee bharein: http://canara.secure-verify.click/881,hinglish,scam,courier,synthetic,cour_hi_1
+safe_otp_en_5,text,876764 is your OTP for ICICI login. Do not share it with anyone.,en,safe,none,synthetic,safe_otp_en
+otp_hi_1_26,text,"Axis se bol raha hun. Rs 100000 cut ho raha hai, rokne ke liye OTP 443897 batayein.",hinglish,scam,otp_fraud,synthetic,otp_hi_1
+cour_hi_1_0,text,Aapka parcel ruka hai. Rs 99 fee bharein: http://axis.secure-verify.online/148,hinglish,scam,courier,synthetic,cour_hi_1
+cour_en_1_16,text,Your parcel is held. Pay Rs 25 customs fee to release: http://bit.ly/RoByhbc,en,scam,courier,synthetic,cour_en_1
+safe_friend_hi_17,text,"Mitali, kal subah Begusarai pe milte hain, theek hai?",hinglish,safe,none,synthetic,safe_friend_hi
+lot_hi_2_32,text,बधाई हो Naveen! आपने 50000 रुपये की लॉटरी जीती है। अभी क्लेम करें: http://bit.ly/eVdDXgE,hi,scam,lottery,synthetic,lot_hi_2
+safe_deliv_en_12,text,Your order has been shipped and will arrive by 05-Dec. Track in the official app.,en,safe,none,synthetic,safe_deliv_en
+safe_friend_hi_36,text,"Diya, kal subah Bharatpur pe milte hain, theek hai?",hinglish,safe,none,synthetic,safe_friend_hi
+otp_hi_1_19,text,"ICICI se bol raha hun. Rs 50000 cut ho raha hai, rokne ke liye OTP 662761 batayein.",hinglish,scam,otp_fraud,synthetic,otp_hi_1
+safe_friend_en_36,text,"Hi Caleb, are we meeting at Madhyamgram at 6 pm today?",en,safe,none,synthetic,safe_friend_en
+safe_deliv_en_39,text,Your order has been shipped and will arrive by 03-Dec. Track in the official app.,en,safe,none,synthetic,safe_deliv_en
+safe_otp_en_22,text,423284 is your OTP for ICICI login. Do not share it with anyone.,en,safe,none,synthetic,safe_otp_en
+safe_friend_hi_16,text,"Tarak, kal subah Belgaum pe milte hain, theek hai?",hinglish,safe,none,synthetic,safe_friend_hi
+lot_hi_1_32,text,Badhai ho Qarin! Aapne Rs 50000 ki lottery jeeti hai. Claim karein: http://pnb-kyc-update.top/login,hinglish,scam,lottery,synthetic,lot_hi_1
+kyc_hi_2_23,text,आपका HDFC खाता आज बंद हो जाएगा। तुरंत KYC अपडेट करें: http://hdfc-kyc-update.xyz/login,hi,scam,bank_kyc,synthetic,kyc_hi_2
+cour_en_1_0,text,Your parcel is held. Pay Rs 49 customs fee to release: http://pnb.secure-verify.online/504,en,scam,courier,synthetic,cour_en_1
+lot_hi_1_29,text,Badhai ho Inaya! Aapne Rs 25000 ki lottery jeeti hai. Claim karein: http://icici-kyc-update.info/login,hinglish,scam,lottery,synthetic,lot_hi_1
+kyc_en_1_19,text,"Dear customer, your ICICI account will be blocked today. Update KYC now: http://icici.secure-verify.xyz/400",en,scam,bank_kyc,synthetic,kyc_en_1
+otp_en_1_30,text,This is SBI support. Share the OTP 734487 sent to your phone to stop a Rs 100000 debit.,en,scam,otp_fraud,synthetic,otp_en_1
+cour_hi_1_3,text,Aapka parcel ruka hai. Rs 99 fee bharein: http://axis.secure-verify.info/522,hinglish,scam,courier,synthetic,cour_hi_1
+kyc_hi_1_20,text,Priya aapka Axis account band ho jayega. Abhi KYC update karein: http://axis-kyc-update.click/login,hinglish,scam,bank_kyc,synthetic,kyc_hi_1
+safe_deliv_en_34,text,Your order has been shipped and will arrive by 05-Dec. Track in the official app.,en,safe,none,synthetic,safe_deliv_en
+lot_hi_2_24,text,बधाई हो Aarush! आपने 100000 रुपये की लॉटरी जीती है। अभी क्लेम करें: http://icici-kyc-update.click/login,hi,scam,lottery,synthetic,lot_hi_2
+lot_hi_1_20,text,Badhai ho Sathvik! Aapne Rs 10000 ki lottery jeeti hai. Claim karein: http://bit.ly/NXdmKoD,hinglish,scam,lottery,synthetic,lot_hi_1
+cour_en_1_4,text,Your parcel is held. Pay Rs 25 customs fee to release: http://hdfc.secure-verify.xyz/523,en,scam,courier,synthetic,cour_en_1
+otp_hi_1_37,text,"ICICI se bol raha hun. Rs 10000 cut ho raha hai, rokne ke liye OTP 685196 batayein.",hinglish,scam,otp_fraud,synthetic,otp_hi_1
+safe_friend_hi_9,text,"Lakshit, kal subah Mehsana pe milte hain, theek hai?",hinglish,safe,none,synthetic,safe_friend_hi
+job_en_1_26,text,Earn Rs 50000 daily from home! Just like videos. WhatsApp now: http://bit.ly/xiHkYTR,en,scam,job_offer,synthetic,job_en_1
+safe_debit_en_35,text,Rs 50000 debited from your HDFC A/c on 06-Dec. Available balance updated.,en,safe,none,synthetic,safe_debit_en
+safe_deliv_en_27,text,Your order has been shipped and will arrive by 02-Dec. Track in the official app.,en,safe,none,synthetic,safe_deliv_en
+kyc_en_1_35,text,"Dear customer, your Axis account will be blocked today. Update KYC now: http://bit.ly/DBeIvCZ",en,scam,bank_kyc,synthetic,kyc_en_1
+lot_hi_2_29,text,बधाई हो Guneet! आपने 25000 रुपये की लॉटरी जीती है। अभी क्लेम करें: http://icici.secure-verify.click/496,hi,scam,lottery,synthetic,lot_hi_2
+kyc_en_1_21,text,"Dear customer, your ICICI account will be blocked today. Update KYC now: http://icici-kyc-update.info/login",en,scam,bank_kyc,synthetic,kyc_en_1
+cour_hi_1_35,text,Aapka parcel ruka hai. Rs 99 fee bharein: http://bit.ly/DEHZORG,hinglish,scam,courier,synthetic,cour_hi_1
+otp_en_1_39,text,This is PNB support. Share the OTP 190403 sent to your phone to stop a Rs 10000 debit.,en,scam,otp_fraud,synthetic,otp_en_1
+lot_hi_1_7,text,Badhai ho Faris! Aapne Rs 25000 ki lottery jeeti hai. Claim karein: http://bit.ly/PphJsqq,hinglish,scam,lottery,synthetic,lot_hi_1
+job_hi_1_34,text,Ghar baithe roz Rs 50000 kamayein! Abhi join karein: http://sbi-kyc-update.click/login,hinglish,scam,job_offer,synthetic,job_hi_1
+safe_friend_en_27,text,"Hi Ayaan, are we meeting at Sambhal at 6 pm today?",en,safe,none,synthetic,safe_friend_en
+safe_otp_hi_22,text,315535 aapka HDFC login OTP hai. Ise kisi ke saath share na karein.,hinglish,safe,none,synthetic,safe_otp_hi
+otp_hi_1_27,text,"PNB se bol raha hun. Rs 25000 cut ho raha hai, rokne ke liye OTP 452713 batayein.",hinglish,scam,otp_fraud,synthetic,otp_hi_1
+safe_debit_en_28,text,Rs 10000 debited from your PNB A/c on 05-Dec. Available balance updated.,en,safe,none,synthetic,safe_debit_en
+job_en_1_24,text,Earn Rs 10000 daily from home! Just like videos. WhatsApp now: http://sbi-kyc-update.click/login,en,scam,job_offer,synthetic,job_en_1
+safe_debit_en_1,text,Rs 25000 debited from your SBI A/c on 03-Dec. Available balance updated.,en,safe,none,synthetic,safe_debit_en
+lot_en_1_22,text,Congratulations Vivaan! You won Rs 100000 in lucky draw. Claim now: http://bit.ly/ejGmdwO,en,scam,lottery,synthetic,lot_en_1
+lot_en_1_30,text,Congratulations Vansha! You won Rs 5000 in lucky draw. Claim now: http://icici.secure-verify.info/809,en,scam,lottery,synthetic,lot_en_1
+kyc_en_1_25,text,"Dear customer, your PNB account will be blocked today. Update KYC now: http://bit.ly/xlCsAPk",en,scam,bank_kyc,synthetic,kyc_en_1
+lot_hi_1_10,text,Badhai ho Yochana! Aapne Rs 25000 ki lottery jeeti hai. Claim karein: http://bit.ly/HDlsvQG,hinglish,scam,lottery,synthetic,lot_hi_1
+safe_friend_en_30,text,"Hi Panini, are we meeting at Mumbai at 6 pm today?",en,safe,none,synthetic,safe_friend_en
+cour_hi_1_13,text,Aapka parcel ruka hai. Rs 25 fee bharein: http://pnb.secure-verify.info/837,hinglish,scam,courier,synthetic,cour_hi_1
+safe_friend_en_39,text,"Hi Yachana, are we meeting at Noida at 6 pm today?",en,safe,none,synthetic,safe_friend_en
+job_en_1_28,text,Earn Rs 5000 daily from home! Just like videos. WhatsApp now: http://bit.ly/uMAOCla,en,scam,job_offer,synthetic,job_en_1
+cour_hi_1_17,text,Aapka parcel ruka hai. Rs 25 fee bharein: http://pnb-kyc-update.xyz/login,hinglish,scam,courier,synthetic,cour_hi_1
+otp_hi_1_36,text,"PNB se bol raha hun. Rs 100000 cut ho raha hai, rokne ke liye OTP 672808 batayein.",hinglish,scam,otp_fraud,synthetic,otp_hi_1
+cour_en_1_29,text,Your parcel is held. Pay Rs 49 customs fee to release: http://hdfc.secure-verify.online/483,en,scam,courier,synthetic,cour_en_1
+safe_friend_hi_3,text,"Rajata, kal subah Motihari pe milte hain, theek hai?",hinglish,safe,none,synthetic,safe_friend_hi
+safe_deliv_en_15,text,Your order has been shipped and will arrive by 04-Dec. Track in the official app.,en,safe,none,synthetic,safe_deliv_en
+job_hi_1_15,text,Ghar baithe roz Rs 50000 kamayein! Abhi join karein: http://bit.ly/SFCMobC,hinglish,scam,job_offer,synthetic,job_hi_1
+otp_hi_1_22,text,"ICICI se bol raha hun. Rs 100000 cut ho raha hai, rokne ke liye OTP 965401 batayein.",hinglish,scam,otp_fraud,synthetic,otp_hi_1
+safe_debit_en_9,text,Rs 10000 debited from your PNB A/c on 06-Dec. Available balance updated.,en,safe,none,synthetic,safe_debit_en
+safe_friend_hi_2,text,"Zarna, kal subah Hospet pe milte hain, theek hai?",hinglish,safe,none,synthetic,safe_friend_hi
+otp_hi_1_16,text,"HDFC se bol raha hun. Rs 10000 cut ho raha hai, rokne ke liye OTP 622469 batayein.",hinglish,scam,otp_fraud,synthetic,otp_hi_1
+cour_hi_1_36,text,Aapka parcel ruka hai. Rs 25 fee bharein: http://sbi-kyc-update.info/login,hinglish,scam,courier,synthetic,cour_hi_1
+safe_otp_en_9,text,155230 is your OTP for ICICI login. Do not share it with anyone.,en,safe,none,synthetic,safe_otp_en
+lot_en_1_24,text,Congratulations Kamya! You won Rs 50000 in lucky draw. Claim now: http://bit.ly/WlgouJb,en,scam,lottery,synthetic,lot_en_1
+safe_otp_en_16,text,342716 is your OTP for Axis login. Do not share it with anyone.,en,safe,none,synthetic,safe_otp_en
+kyc_hi_2_18,text,आपका Canara खाता आज बंद हो जाएगा। तुरंत KYC अपडेट करें: http://canara.secure-verify.xyz/813,hi,scam,bank_kyc,synthetic,kyc_hi_2
+safe_otp_en_25,text,959926 is your OTP for HDFC login. Do not share it with anyone.,en,safe,none,synthetic,safe_otp_en
+kyc_en_1_31,text,"Dear customer, your HDFC account will be blocked today. Update KYC now: http://hdfc-kyc-update.online/login",en,scam,bank_kyc,synthetic,kyc_en_1
+lot_hi_1_9,text,Badhai ho Eiravati! Aapne Rs 50000 ki lottery jeeti hai. Claim karein: http://hdfc-kyc-update.online/login,hinglish,scam,lottery,synthetic,lot_hi_1
+kyc_hi_2_17,text,आपका PNB खाता आज बंद हो जाएगा। तुरंत KYC अपडेट करें: http://pnb-kyc-update.online/login,hi,scam,bank_kyc,synthetic,kyc_hi_2
+safe_otp_hi_29,text,587648 aapka Axis login OTP hai. Ise kisi ke saath share na karein.,hinglish,safe,none,synthetic,safe_otp_hi
+cour_hi_1_28,text,Aapka parcel ruka hai. Rs 99 fee bharein: http://pnb-kyc-update.online/login,hinglish,scam,courier,synthetic,cour_hi_1
+lot_hi_1_38,text,Badhai ho Maya! Aapne Rs 50000 ki lottery jeeti hai. Claim karein: http://bit.ly/QMKcylA,hinglish,scam,lottery,synthetic,lot_hi_1
+otp_hi_1_38,text,"ICICI se bol raha hun. Rs 10000 cut ho raha hai, rokne ke liye OTP 839233 batayein.",hinglish,scam,otp_fraud,synthetic,otp_hi_1
+otp_hi_1_1,text,"Axis se bol raha hun. Rs 5000 cut ho raha hai, rokne ke liye OTP 588461 batayein.",hinglish,scam,otp_fraud,synthetic,otp_hi_1
+kyc_en_1_18,text,"Dear customer, your Axis account will be blocked today. Update KYC now: http://axis-kyc-update.info/login",en,scam,bank_kyc,synthetic,kyc_en_1
+job_en_1_21,text,Earn Rs 10000 daily from home! Just like videos. WhatsApp now: http://bit.ly/aOqkxVz,en,scam,job_offer,synthetic,job_en_1
+otp_en_1_12,text,This is Canara support. Share the OTP 550089 sent to your phone to stop a Rs 10000 debit.,en,scam,otp_fraud,synthetic,otp_en_1
+otp_hi_1_8,text,"ICICI se bol raha hun. Rs 5000 cut ho raha hai, rokne ke liye OTP 772612 batayein.",hinglish,scam,otp_fraud,synthetic,otp_hi_1
+kyc_en_1_37,text,"Dear customer, your Axis account will be blocked today. Update KYC now: http://axis-kyc-update.top/login",en,scam,bank_kyc,synthetic,kyc_en_1
+lot_hi_2_18,text,बधाई हो Wridesh! आपने 10000 रुपये की लॉटरी जीती है। अभी क्लेम करें: http://bit.ly/FHCsphD,hi,scam,lottery,synthetic,lot_hi_2
+kyc_hi_2_4,text,आपका Axis खाता आज बंद हो जाएगा। तुरंत KYC अपडेट करें: http://axis.secure-verify.xyz/311,hi,scam,bank_kyc,synthetic,kyc_hi_2
+kyc_en_1_8,text,"Dear customer, your HDFC account will be blocked today. Update KYC now: http://hdfc-kyc-update.click/login",en,scam,bank_kyc,synthetic,kyc_en_1
+kyc_hi_2_38,text,आपका PNB खाता आज बंद हो जाएगा। तुरंत KYC अपडेट करें: http://pnb-kyc-update.click/login,hi,scam,bank_kyc,synthetic,kyc_hi_2
+job_hi_1_33,text,Ghar baithe roz Rs 5000 kamayein! Abhi join karein: http://canara-kyc-update.top/login,hinglish,scam,job_offer,synthetic,job_hi_1
+lot_en_1_7,text,Congratulations Wridesh! You won Rs 25000 in lucky draw. Claim now: http://pnb.secure-verify.online/227,en,scam,lottery,synthetic,lot_en_1
+otp_en_1_22,text,This is SBI support. Share the OTP 879414 sent to your phone to stop a Rs 50000 debit.,en,scam,otp_fraud,synthetic,otp_en_1
+otp_hi_1_35,text,"SBI se bol raha hun. Rs 25000 cut ho raha hai, rokne ke liye OTP 601608 batayein.",hinglish,scam,otp_fraud,synthetic,otp_hi_1
+otp_hi_1_9,text,"PNB se bol raha hun. Rs 50000 cut ho raha hai, rokne ke liye OTP 770030 batayein.",hinglish,scam,otp_fraud,synthetic,otp_hi_1
+kyc_hi_1_15,text,Priya aapka HDFC account band ho jayega. Abhi KYC update karein: http://hdfc.secure-verify.top/142,hinglish,scam,bank_kyc,synthetic,kyc_hi_1
+safe_deliv_en_6,text,Your order has been shipped and will arrive by 03-Dec. Track in the official app.,en,safe,none,synthetic,safe_deliv_en
+kyc_en_1_3,text,"Dear customer, your Canara account will be blocked today. Update KYC now: http://canara.secure-verify.online/325",en,scam,bank_kyc,synthetic,kyc_en_1
+safe_debit_en_21,text,Rs 25000 debited from your Axis A/c on 03-Dec. Available balance updated.,en,safe,none,synthetic,safe_debit_en
+kyc_en_1_23,text,"Dear customer, your ICICI account will be blocked today. Update KYC now: http://bit.ly/ksJQfOh",en,scam,bank_kyc,synthetic,kyc_en_1
+safe_debit_en_27,text,Rs 25000 debited from your HDFC A/c on 02-Dec. Available balance updated.,en,safe,none,synthetic,safe_debit_en
+otp_en_1_5,text,This is HDFC support. Share the OTP 626392 sent to your phone to stop a Rs 5000 debit.,en,scam,otp_fraud,synthetic,otp_en_1
+kyc_hi_2_32,text,आपका HDFC खाता आज बंद हो जाएगा। तुरंत KYC अपडेट करें: http://bit.ly/FqhzSwk,hi,scam,bank_kyc,synthetic,kyc_hi_2
+cour_hi_1_12,text,Aapka parcel ruka hai. Rs 25 fee bharein: http://axis-kyc-update.xyz/login,hinglish,scam,courier,synthetic,cour_hi_1
+cour_en_1_11,text,Your parcel is held. Pay Rs 99 customs fee to release: http://bit.ly/PkJccJD,en,scam,courier,synthetic,cour_en_1
+cour_hi_1_16,text,Aapka parcel ruka hai. Rs 49 fee bharein: http://bit.ly/VqShIEf,hinglish,scam,courier,synthetic,cour_hi_1
+kyc_en_1_26,text,"Dear customer, your Canara account will be blocked today. Update KYC now: http://bit.ly/UWLtehM",en,scam,bank_kyc,synthetic,kyc_en_1
+kyc_hi_1_7,text,Priya aapka HDFC account band ho jayega. Abhi KYC update karein: http://hdfc.secure-verify.xyz/350,hinglish,scam,bank_kyc,synthetic,kyc_hi_1
+safe_deliv_en_28,text,Your order has been shipped and will arrive by 06-Dec. Track in the official app.,en,safe,none,synthetic,safe_deliv_en
+safe_deliv_en_26,text,Your order has been shipped and will arrive by 01-Dec. Track in the official app.,en,safe,none,synthetic,safe_deliv_en
+kyc_en_1_12,text,"Dear customer, your ICICI account will be blocked today. Update KYC now: http://icici-kyc-update.xyz/login",en,scam,bank_kyc,synthetic,kyc_en_1
+safe_friend_hi_5,text,"Isaac, kal subah Nellore pe milte hain, theek hai?",hinglish,safe,none,synthetic,safe_friend_hi
+job_en_1_14,text,Earn Rs 100000 daily from home! Just like videos. WhatsApp now: http://bit.ly/QJlIIRh,en,scam,job_offer,synthetic,job_en_1
+cour_en_1_20,text,Your parcel is held. Pay Rs 49 customs fee to release: http://bit.ly/EuITlzM,en,scam,courier,synthetic,cour_en_1
+lot_hi_2_0,text,बधाई हो Ikshita! आपने 100000 रुपये की लॉटरी जीती है। अभी क्लेम करें: http://bit.ly/yCaBkPA,hi,scam,lottery,synthetic,lot_hi_2
+otp_en_1_10,text,This is ICICI support. Share the OTP 769989 sent to your phone to stop a Rs 10000 debit.,en,scam,otp_fraud,synthetic,otp_en_1
+safe_otp_hi_1,text,945372 aapka Axis login OTP hai. Ise kisi ke saath share na karein.,hinglish,safe,none,synthetic,safe_otp_hi
+safe_friend_hi_35,text,"Sara, kal subah Singrauli pe milte hain, theek hai?",hinglish,safe,none,synthetic,safe_friend_hi
+cour_en_1_23,text,Your parcel is held. Pay Rs 99 customs fee to release: http://hdfc-kyc-update.info/login,en,scam,courier,synthetic,cour_en_1
+kyc_hi_2_35,text,आपका Canara खाता आज बंद हो जाएगा। तुरंत KYC अपडेट करें: http://canara-kyc-update.top/login,hi,scam,bank_kyc,synthetic,kyc_hi_2
+otp_en_1_32,text,This is PNB support. Share the OTP 218959 sent to your phone to stop a Rs 25000 debit.,en,scam,otp_fraud,synthetic,otp_en_1
+cour_hi_1_39,text,Aapka parcel ruka hai. Rs 99 fee bharein: http://bit.ly/OaeRTWQ,hinglish,scam,courier,synthetic,cour_hi_1
+lot_hi_1_3,text,Badhai ho Benjamin! Aapne Rs 25000 ki lottery jeeti hai. Claim karein: http://pnb.secure-verify.info/863,hinglish,scam,lottery,synthetic,lot_hi_1
+safe_otp_hi_39,text,256911 aapka Canara login OTP hai. Ise kisi ke saath share na karein.,hinglish,safe,none,synthetic,safe_otp_hi
+safe_debit_en_6,text,Rs 50000 debited from your ICICI A/c on 03-Dec. Available balance updated.,en,safe,none,synthetic,safe_debit_en
+safe_friend_en_13,text,"Hi Gayathri, are we meeting at Agra at 6 pm today?",en,safe,none,synthetic,safe_friend_en
+kyc_hi_1_6,text,Priya aapka PNB account band ho jayega. Abhi KYC update karein: http://bit.ly/xRqMGeK,hinglish,scam,bank_kyc,synthetic,kyc_hi_1
+job_en_1_0,text,Earn Rs 5000 daily from home! Just like videos. WhatsApp now: http://bit.ly/BhBbuus,en,scam,job_offer,synthetic,job_en_1
+job_hi_1_37,text,Ghar baithe roz Rs 50000 kamayein! Abhi join karein: http://pnb.secure-verify.top/649,hinglish,scam,job_offer,synthetic,job_hi_1
+cour_hi_1_6,text,Aapka parcel ruka hai. Rs 99 fee bharein: http://canara-kyc-update.info/login,hinglish,scam,courier,synthetic,cour_hi_1
+safe_friend_hi_34,text,"Upasna, kal subah Ludhiana pe milte hain, theek hai?",hinglish,safe,none,synthetic,safe_friend_hi
+safe_otp_hi_25,text,408857 aapka Axis login OTP hai. Ise kisi ke saath share na karein.,hinglish,safe,none,synthetic,safe_otp_hi
+job_hi_1_2,text,Ghar baithe roz Rs 50000 kamayein! Abhi join karein: http://axis-kyc-update.xyz/login,hinglish,scam,job_offer,synthetic,job_hi_1
+safe_otp_en_33,text,778720 is your OTP for Axis login. Do not share it with anyone.,en,safe,none,synthetic,safe_otp_en
+kyc_hi_1_32,text,Priya aapka Canara account band ho jayega. Abhi KYC update karein: http://bit.ly/BMOBfNu,hinglish,scam,bank_kyc,synthetic,kyc_hi_1
+otp_en_1_18,text,This is PNB support. Share the OTP 601776 sent to your phone to stop a Rs 50000 debit.,en,scam,otp_fraud,synthetic,otp_en_1
+cour_en_1_19,text,Your parcel is held. Pay Rs 25 customs fee to release: http://icici-kyc-update.info/login,en,scam,courier,synthetic,cour_en_1
+safe_otp_hi_7,text,838761 aapka HDFC login OTP hai. Ise kisi ke saath share na karein.,hinglish,safe,none,synthetic,safe_otp_hi
+safe_friend_en_17,text,"Hi Gaurangi, are we meeting at Bally at 6 pm today?",en,safe,none,synthetic,safe_friend_en
+lot_en_1_36,text,Congratulations Krishna! You won Rs 50000 in lucky draw. Claim now: http://bit.ly/IPXoAww,en,scam,lottery,synthetic,lot_en_1
+cour_en_1_39,text,Your parcel is held. Pay Rs 99 customs fee to release: http://bit.ly/JDsYgdm,en,scam,courier,synthetic,cour_en_1
+safe_deliv_en_32,text,Your order has been shipped and will arrive by 04-Dec. Track in the official app.,en,safe,none,synthetic,safe_deliv_en
+safe_otp_en_27,text,164664 is your OTP for HDFC login. Do not share it with anyone.,en,safe,none,synthetic,safe_otp_en
+job_hi_1_36,text,Ghar baithe roz Rs 5000 kamayein! Abhi join karein: http://pnb.secure-verify.info/256,hinglish,scam,job_offer,synthetic,job_hi_1
+cour_en_1_17,text,Your parcel is held. Pay Rs 49 customs fee to release: http://bit.ly/cDRQCGd,en,scam,courier,synthetic,cour_en_1
+kyc_hi_2_28,text,आपका SBI खाता आज बंद हो जाएगा। तुरंत KYC अपडेट करें: http://sbi.secure-verify.click/326,hi,scam,bank_kyc,synthetic,kyc_hi_2
+kyc_en_1_20,text,"Dear customer, your Canara account will be blocked today. Update KYC now: http://canara-kyc-update.click/login",en,scam,bank_kyc,synthetic,kyc_en_1
+safe_friend_hi_19,text,"Ranbir, kal subah Tenali pe milte hain, theek hai?",hinglish,safe,none,synthetic,safe_friend_hi
+kyc_hi_1_16,text,Priya aapka HDFC account band ho jayega. Abhi KYC update karein: http://bit.ly/PsTNxjU,hinglish,scam,bank_kyc,synthetic,kyc_hi_1
+kyc_hi_2_16,text,आपका PNB खाता आज बंद हो जाएगा। तुरंत KYC अपडेट करें: http://pnb-kyc-update.xyz/login,hi,scam,bank_kyc,synthetic,kyc_hi_2
+lot_hi_2_12,text,बधाई हो Harini! आपने 5000 रुपये की लॉटरी जीती है। अभी क्लेम करें: http://bit.ly/FMQtkLT,hi,scam,lottery,synthetic,lot_hi_2
+kyc_hi_2_19,text,आपका PNB खाता आज बंद हो जाएगा। तुरंत KYC अपडेट करें: http://pnb.secure-verify.click/645,hi,scam,bank_kyc,synthetic,kyc_hi_2
+safe_friend_hi_12,text,"Vasana, kal subah Gopalpur pe milte hain, theek hai?",hinglish,safe,none,synthetic,safe_friend_hi
+lot_hi_1_28,text,Badhai ho Leela! Aapne Rs 50000 ki lottery jeeti hai. Claim karein: http://bit.ly/uclBKgH,hinglish,scam,lottery,synthetic,lot_hi_1
+safe_friend_hi_26,text,"Ekapad, kal subah Vellore pe milte hain, theek hai?",hinglish,safe,none,synthetic,safe_friend_hi
+kyc_hi_1_1,text,Priya aapka PNB account band ho jayega. Abhi KYC update karein: http://pnb-kyc-update.top/login,hinglish,scam,bank_kyc,synthetic,kyc_hi_1
+kyc_hi_1_23,text,Priya aapka PNB account band ho jayega. Abhi KYC update karein: http://bit.ly/KmCGJkk,hinglish,scam,bank_kyc,synthetic,kyc_hi_1
+cour_hi_1_11,text,Aapka parcel ruka hai. Rs 49 fee bharein: http://axis.secure-verify.online/879,hinglish,scam,courier,synthetic,cour_hi_1
+kyc_hi_2_31,text,आपका HDFC खाता आज बंद हो जाएगा। तुरंत KYC अपडेट करें: http://hdfc-kyc-update.xyz/login,hi,scam,bank_kyc,synthetic,kyc_hi_2
+job_en_1_38,text,Earn Rs 5000 daily from home! Just like videos. WhatsApp now: http://axis-kyc-update.online/login,en,scam,job_offer,synthetic,job_en_1
+safe_otp_hi_33,text,995420 aapka Axis login OTP hai. Ise kisi ke saath share na karein.,hinglish,safe,none,synthetic,safe_otp_hi
+kyc_hi_2_25,text,आपका HDFC खाता आज बंद हो जाएगा। तुरंत KYC अपडेट करें: http://hdfc.secure-verify.click/448,hi,scam,bank_kyc,synthetic,kyc_hi_2
+otp_hi_1_31,text,"Canara se bol raha hun. Rs 100000 cut ho raha hai, rokne ke liye OTP 856215 batayein.",hinglish,scam,otp_fraud,synthetic,otp_hi_1
+job_hi_1_18,text,Ghar baithe roz Rs 10000 kamayein! Abhi join karein: http://bit.ly/NbweuxI,hinglish,scam,job_offer,synthetic,job_hi_1
+safe_otp_en_29,text,167603 is your OTP for Canara login. Do not share it with anyone.,en,safe,none,synthetic,safe_otp_en
+kyc_en_1_1,text,"Dear customer, your Canara account will be blocked today. Update KYC now: http://bit.ly/Unxkppi",en,scam,bank_kyc,synthetic,kyc_en_1
+otp_hi_1_25,text,"Axis se bol raha hun. Rs 10000 cut ho raha hai, rokne ke liye OTP 449218 batayein.",hinglish,scam,otp_fraud,synthetic,otp_hi_1
+kyc_hi_1_19,text,Priya aapka Canara account band ho jayega. Abhi KYC update karein: http://canara-kyc-update.xyz/login,hinglish,scam,bank_kyc,synthetic,kyc_hi_1
+lot_en_1_32,text,Congratulations Widisha! You won Rs 25000 in lucky draw. Claim now: http://bit.ly/SRqfPQT,en,scam,lottery,synthetic,lot_en_1
+job_en_1_32,text,Earn Rs 10000 daily from home! Just like videos. WhatsApp now: http://canara-kyc-update.click/login,en,scam,job_offer,synthetic,job_en_1
+safe_debit_en_36,text,Rs 50000 debited from your PNB A/c on 02-Dec. Available balance updated.,en,safe,none,synthetic,safe_debit_en
+cour_hi_1_32,text,Aapka parcel ruka hai. Rs 25 fee bharein: http://sbi-kyc-update.info/login,hinglish,scam,courier,synthetic,cour_hi_1
+lot_hi_1_36,text,Badhai ho Brijesh! Aapne Rs 5000 ki lottery jeeti hai. Claim karein: http://sbi.secure-verify.info/675,hinglish,scam,lottery,synthetic,lot_hi_1
+otp_en_1_13,text,This is SBI support. Share the OTP 796643 sent to your phone to stop a Rs 50000 debit.,en,scam,otp_fraud,synthetic,otp_en_1
+job_en_1_17,text,Earn Rs 5000 daily from home! Just like videos. WhatsApp now: http://canara.secure-verify.click/915,en,scam,job_offer,synthetic,job_en_1
+safe_otp_en_39,text,204998 is your OTP for Axis login. Do not share it with anyone.,en,safe,none,synthetic,safe_otp_en
+safe_deliv_en_19,text,Your order has been shipped and will arrive by 04-Dec. Track in the official app.,en,safe,none,synthetic,safe_deliv_en
+cour_hi_1_7,text,Aapka parcel ruka hai. Rs 49 fee bharein: http://canara-kyc-update.info/login,hinglish,scam,courier,synthetic,cour_hi_1
+lot_en_1_5,text,Congratulations Upma! You won Rs 10000 in lucky draw. Claim now: http://bit.ly/TCerouv,en,scam,lottery,synthetic,lot_en_1
+lot_hi_2_36,text,बधाई हो Odika! आपने 5000 रुपये की लॉटरी जीती है। अभी क्लेम करें: http://hdfc.secure-verify.top/179,hi,scam,lottery,synthetic,lot_hi_2
+safe_otp_en_4,text,264951 is your OTP for PNB login. Do not share it with anyone.,en,safe,none,synthetic,safe_otp_en
+kyc_en_1_2,text,"Dear customer, your SBI account will be blocked today. Update KYC now: http://bit.ly/bousWFJ",en,scam,bank_kyc,synthetic,kyc_en_1
+cour_en_1_13,text,Your parcel is held. Pay Rs 49 customs fee to release: http://bit.ly/VrcYJiz,en,scam,courier,synthetic,cour_en_1
+safe_otp_hi_9,text,689275 aapka HDFC login OTP hai. Ise kisi ke saath share na karein.,hinglish,safe,none,synthetic,safe_otp_hi
+cour_en_1_34,text,Your parcel is held. Pay Rs 25 customs fee to release: http://canara-kyc-update.online/login,en,scam,courier,synthetic,cour_en_1
+safe_deliv_en_7,text,Your order has been shipped and will arrive by 05-Dec. Track in the official app.,en,safe,none,synthetic,safe_deliv_en
+otp_en_1_38,text,This is HDFC support. Share the OTP 680933 sent to your phone to stop a Rs 5000 debit.,en,scam,otp_fraud,synthetic,otp_en_1
+safe_friend_en_5,text,"Hi Ria, are we meeting at Vadodara at 6 pm today?",en,safe,none,synthetic,safe_friend_en
+safe_friend_hi_1,text,"Vansha, kal subah Munger pe milte hain, theek hai?",hinglish,safe,none,synthetic,safe_friend_hi
+lot_en_1_35,text,Congratulations Aryan! You won Rs 50000 in lucky draw. Claim now: http://bit.ly/sLehjSs,en,scam,lottery,synthetic,lot_en_1
+cour_en_1_6,text,Your parcel is held. Pay Rs 25 customs fee to release: http://bit.ly/rRZLPlP,en,scam,courier,synthetic,cour_en_1
+safe_debit_en_4,text,Rs 25000 debited from your ICICI A/c on 02-Dec. Available balance updated.,en,safe,none,synthetic,safe_debit_en
+safe_friend_hi_7,text,"Leela, kal subah Morena pe milte hain, theek hai?",hinglish,safe,none,synthetic,safe_friend_hi
+job_hi_1_10,text,Ghar baithe roz Rs 50000 kamayein! Abhi join karein: http://axis-kyc-update.online/login,hinglish,scam,job_offer,synthetic,job_hi_1
+lot_en_1_37,text,Congratulations Ekani! You won Rs 50000 in lucky draw. Claim now: http://hdfc-kyc-update.online/login,en,scam,lottery,synthetic,lot_en_1
+safe_friend_en_24,text,"Hi Aryan, are we meeting at Shahjahanpur at 6 pm today?",en,safe,none,synthetic,safe_friend_en
+kyc_hi_1_5,text,Priya aapka Axis account band ho jayega. Abhi KYC update karein: http://axis.secure-verify.click/568,hinglish,scam,bank_kyc,synthetic,kyc_hi_1
+cour_en_1_18,text,Your parcel is held. Pay Rs 99 customs fee to release: http://hdfc.secure-verify.info/820,en,scam,courier,synthetic,cour_en_1
+otp_en_1_6,text,This is ICICI support. Share the OTP 434165 sent to your phone to stop a Rs 10000 debit.,en,scam,otp_fraud,synthetic,otp_en_1
+safe_otp_en_3,text,577309 is your OTP for PNB login. Do not share it with anyone.,en,safe,none,synthetic,safe_otp_en
+safe_debit_en_24,text,Rs 5000 debited from your ICICI A/c on 02-Dec. Available balance updated.,en,safe,none,synthetic,safe_debit_en
+otp_hi_1_24,text,"ICICI se bol raha hun. Rs 10000 cut ho raha hai, rokne ke liye OTP 633853 batayein.",hinglish,scam,otp_fraud,synthetic,otp_hi_1
+lot_hi_2_22,text,बधाई हो Lohit! आपने 25000 रुपये की लॉटरी जीती है। अभी क्लेम करें: http://sbi.secure-verify.online/746,hi,scam,lottery,synthetic,lot_hi_2
+lot_hi_2_33,text,बधाई हो Arunima! आपने 25000 रुपये की लॉटरी जीती है। अभी क्लेम करें: http://canara.secure-verify.click/672,hi,scam,lottery,synthetic,lot_hi_2
+safe_debit_en_23,text,Rs 5000 debited from your PNB A/c on 05-Dec. Available balance updated.,en,safe,none,synthetic,safe_debit_en
+safe_friend_en_2,text,"Hi Manan, are we meeting at Kottayam at 6 pm today?",en,safe,none,synthetic,safe_friend_en
+safe_otp_hi_35,text,232315 aapka HDFC login OTP hai. Ise kisi ke saath share na karein.,hinglish,safe,none,synthetic,safe_otp_hi
+cour_en_1_8,text,Your parcel is held. Pay Rs 99 customs fee to release: http://hdfc.secure-verify.online/906,en,scam,courier,synthetic,cour_en_1
+otp_hi_1_28,text,"PNB se bol raha hun. Rs 100000 cut ho raha hai, rokne ke liye OTP 597960 batayein.",hinglish,scam,otp_fraud,synthetic,otp_hi_1
+lot_en_1_19,text,Congratulations Ishani! You won Rs 5000 in lucky draw. Claim now: http://icici.secure-verify.xyz/665,en,scam,lottery,synthetic,lot_en_1
+safe_otp_en_6,text,594681 is your OTP for PNB login. Do not share it with anyone.,en,safe,none,synthetic,safe_otp_en
+lot_hi_2_39,text,बधाई हो Amol! आपने 10000 रुपये की लॉटरी जीती है। अभी क्लेम करें: http://bit.ly/UeheOXy,hi,scam,lottery,synthetic,lot_hi_2
+safe_deliv_en_36,text,Your order has been shipped and will arrive by 02-Dec. Track in the official app.,en,safe,none,synthetic,safe_deliv_en
+safe_otp_hi_16,text,504684 aapka SBI login OTP hai. Ise kisi ke saath share na karein.,hinglish,safe,none,synthetic,safe_otp_hi
+safe_otp_hi_19,text,177804 aapka SBI login OTP hai. Ise kisi ke saath share na karein.,hinglish,safe,none,synthetic,safe_otp_hi
+kyc_en_1_17,text,"Dear customer, your HDFC account will be blocked today. Update KYC now: http://hdfc-kyc-update.top/login",en,scam,bank_kyc,synthetic,kyc_en_1
+kyc_en_1_14,text,"Dear customer, your Axis account will be blocked today. Update KYC now: http://axis.secure-verify.online/246",en,scam,bank_kyc,synthetic,kyc_en_1
+kyc_hi_2_7,text,आपका Axis खाता आज बंद हो जाएगा। तुरंत KYC अपडेट करें: http://axis.secure-verify.click/546,hi,scam,bank_kyc,synthetic,kyc_hi_2
+safe_otp_en_11,text,310418 is your OTP for ICICI login. Do not share it with anyone.,en,safe,none,synthetic,safe_otp_en
+job_en_1_34,text,Earn Rs 50000 daily from home! Just like videos. WhatsApp now: http://axis.secure-verify.top/688,en,scam,job_offer,synthetic,job_en_1
+otp_hi_1_39,text,"Axis se bol raha hun. Rs 25000 cut ho raha hai, rokne ke liye OTP 227794 batayein.",hinglish,scam,otp_fraud,synthetic,otp_hi_1
+lot_hi_2_26,text,बधाई हो Dayita! आपने 100000 रुपये की लॉटरी जीती है। अभी क्लेम करें: http://pnb.secure-verify.click/719,hi,scam,lottery,synthetic,lot_hi_2
+safe_deliv_en_23,text,Your order has been shipped and will arrive by 01-Dec. Track in the official app.,en,safe,none,synthetic,safe_deliv_en
+lot_en_1_6,text,Congratulations Vamakshi! You won Rs 25000 in lucky draw. Claim now: http://icici-kyc-update.top/login,en,scam,lottery,synthetic,lot_en_1
+job_en_1_31,text,Earn Rs 50000 daily from home! Just like videos. WhatsApp now: http://axis.secure-verify.xyz/456,en,scam,job_offer,synthetic,job_en_1
+safe_deliv_en_4,text,Your order has been shipped and will arrive by 05-Dec. Track in the official app.,en,safe,none,synthetic,safe_deliv_en
+safe_debit_en_25,text,Rs 10000 debited from your PNB A/c on 02-Dec. Available balance updated.,en,safe,none,synthetic,safe_debit_en
+safe_debit_en_14,text,Rs 10000 debited from your Axis A/c on 05-Dec. Available balance updated.,en,safe,none,synthetic,safe_debit_en
+kyc_hi_1_39,text,Priya aapka Canara account band ho jayega. Abhi KYC update karein: http://bit.ly/lLAyExS,hinglish,scam,bank_kyc,synthetic,kyc_hi_1
+job_hi_1_16,text,Ghar baithe roz Rs 10000 kamayein! Abhi join karein: http://hdfc.secure-verify.online/100,hinglish,scam,job_offer,synthetic,job_hi_1
+safe_friend_hi_4,text,"Vrishti, kal subah Sagar pe milte hain, theek hai?",hinglish,safe,none,synthetic,safe_friend_hi
+kyc_hi_1_2,text,Priya aapka SBI account band ho jayega. Abhi KYC update karein: http://bit.ly/DAVPbcj,hinglish,scam,bank_kyc,synthetic,kyc_hi_1
+otp_en_1_28,text,This is ICICI support. Share the OTP 638009 sent to your phone to stop a Rs 50000 debit.,en,scam,otp_fraud,synthetic,otp_en_1
+safe_otp_en_20,text,312559 is your OTP for Canara login. Do not share it with anyone.,en,safe,none,synthetic,safe_otp_en
+kyc_en_1_13,text,"Dear customer, your SBI account will be blocked today. Update KYC now: http://bit.ly/MZFzsud",en,scam,bank_kyc,synthetic,kyc_en_1
+safe_otp_en_12,text,486162 is your OTP for ICICI login. Do not share it with anyone.,en,safe,none,synthetic,safe_otp_en
+safe_friend_hi_13,text,"Gavin, kal subah Sultan Pur Majra pe milte hain, theek hai?",hinglish,safe,none,synthetic,safe_friend_hi
+job_en_1_30,text,Earn Rs 100000 daily from home! Just like videos. WhatsApp now: http://canara.secure-verify.info/754,en,scam,job_offer,synthetic,job_en_1
+kyc_en_1_32,text,"Dear customer, your ICICI account will be blocked today. Update KYC now: http://bit.ly/uzWgrPA",en,scam,bank_kyc,synthetic,kyc_en_1
+kyc_hi_1_8,text,Priya aapka PNB account band ho jayega. Abhi KYC update karein: http://bit.ly/EOKNGnH,hinglish,scam,bank_kyc,synthetic,kyc_hi_1
+kyc_hi_1_12,text,Priya aapka Canara account band ho jayega. Abhi KYC update karein: http://canara-kyc-update.online/login,hinglish,scam,bank_kyc,synthetic,kyc_hi_1
+job_hi_1_39,text,Ghar baithe roz Rs 100000 kamayein! Abhi join karein: http://bit.ly/lcIzRGz,hinglish,scam,job_offer,synthetic,job_hi_1
+cour_hi_1_29,text,Aapka parcel ruka hai. Rs 25 fee bharein: http://canara.secure-verify.top/970,hinglish,scam,courier,synthetic,cour_hi_1
+job_hi_1_6,text,Ghar baithe roz Rs 25000 kamayein! Abhi join karein: http://pnb.secure-verify.click/820,hinglish,scam,job_offer,synthetic,job_hi_1
+cour_en_1_21,text,Your parcel is held. Pay Rs 99 customs fee to release: http://bit.ly/vikZbgZ,en,scam,courier,synthetic,cour_en_1
+job_en_1_1,text,Earn Rs 50000 daily from home! Just like videos. WhatsApp now: http://icici.secure-verify.xyz/398,en,scam,job_offer,synthetic,job_en_1
+job_en_1_25,text,Earn Rs 50000 daily from home! Just like videos. WhatsApp now: http://pnb.secure-verify.click/673,en,scam,job_offer,synthetic,job_en_1
+kyc_hi_1_24,text,Priya aapka ICICI account band ho jayega. Abhi KYC update karein: http://icici-kyc-update.online/login,hinglish,scam,bank_kyc,synthetic,kyc_hi_1
+kyc_en_1_11,text,"Dear customer, your HDFC account will be blocked today. Update KYC now: http://bit.ly/VpGQyWI",en,scam,bank_kyc,synthetic,kyc_en_1
+safe_friend_en_19,text,"Hi Aachal, are we meeting at Imphal at 6 pm today?",en,safe,none,synthetic,safe_friend_en
+safe_otp_hi_21,text,785386 aapka ICICI login OTP hai. Ise kisi ke saath share na karein.,hinglish,safe,none,synthetic,safe_otp_hi
+safe_otp_hi_6,text,838927 aapka Canara login OTP hai. Ise kisi ke saath share na karein.,hinglish,safe,none,synthetic,safe_otp_hi
+cour_hi_1_27,text,Aapka parcel ruka hai. Rs 25 fee bharein: http://icici-kyc-update.info/login,hinglish,scam,courier,synthetic,cour_hi_1
+otp_en_1_26,text,This is ICICI support. Share the OTP 823270 sent to your phone to stop a Rs 50000 debit.,en,scam,otp_fraud,synthetic,otp_en_1
+otp_hi_1_20,text,"SBI se bol raha hun. Rs 25000 cut ho raha hai, rokne ke liye OTP 483713 batayein.",hinglish,scam,otp_fraud,synthetic,otp_hi_1
+job_hi_1_22,text,Ghar baithe roz Rs 50000 kamayein! Abhi join karein: http://canara-kyc-update.top/login,hinglish,scam,job_offer,synthetic,job_hi_1
+safe_friend_en_32,text,"Hi Samuel, are we meeting at Ghaziabad at 6 pm today?",en,safe,none,synthetic,safe_friend_en
+job_en_1_27,text,Earn Rs 50000 daily from home! Just like videos. WhatsApp now: http://bit.ly/NKLdtTE,en,scam,job_offer,synthetic,job_en_1
+lot_hi_2_2,text,बधाई हो Chasmum! आपने 50000 रुपये की लॉटरी जीती है। अभी क्लेम करें: http://bit.ly/BttXoKI,hi,scam,lottery,synthetic,lot_hi_2
+cour_en_1_10,text,Your parcel is held. Pay Rs 49 customs fee to release: http://axis-kyc-update.info/login,en,scam,courier,synthetic,cour_en_1
+otp_hi_1_29,text,"SBI se bol raha hun. Rs 50000 cut ho raha hai, rokne ke liye OTP 422623 batayein.",hinglish,scam,otp_fraud,synthetic,otp_hi_1
+lot_en_1_16,text,Congratulations Abhiram! You won Rs 50000 in lucky draw. Claim now: http://bit.ly/gCrusyQ,en,scam,lottery,synthetic,lot_en_1
+lot_en_1_29,text,Congratulations Bhavika! You won Rs 10000 in lucky draw. Claim now: http://bit.ly/eLdmIIo,en,scam,lottery,synthetic,lot_en_1
+cour_en_1_14,text,Your parcel is held. Pay Rs 25 customs fee to release: http://icici-kyc-update.xyz/login,en,scam,courier,synthetic,cour_en_1
+lot_hi_1_2,text,Badhai ho Eesha! Aapne Rs 50000 ki lottery jeeti hai. Claim karein: http://bit.ly/SKMVJAH,hinglish,scam,lottery,synthetic,lot_hi_1
+lot_hi_1_0,text,Badhai ho Isha! Aapne Rs 10000 ki lottery jeeti hai. Claim karein: http://canara.secure-verify.online/965,hinglish,scam,lottery,synthetic,lot_hi_1
+kyc_hi_2_36,text,आपका Axis खाता आज बंद हो जाएगा। तुरंत KYC अपडेट करें: http://axis-kyc-update.online/login,hi,scam,bank_kyc,synthetic,kyc_hi_2
+safe_otp_en_28,text,760914 is your OTP for HDFC login. Do not share it with anyone.,en,safe,none,synthetic,safe_otp_en
+kyc_hi_2_2,text,आपका ICICI खाता आज बंद हो जाएगा। तुरंत KYC अपडेट करें: http://icici-kyc-update.click/login,hi,scam,bank_kyc,synthetic,kyc_hi_2
+job_hi_1_35,text,Ghar baithe roz Rs 50000 kamayein! Abhi join karein: http://bit.ly/cGVSEsU,hinglish,scam,job_offer,synthetic,job_hi_1
+safe_friend_en_8,text,"Hi Lavanya, are we meeting at Sagar at 6 pm today?",en,safe,none,synthetic,safe_friend_en
+safe_otp_hi_4,text,120896 aapka Axis login OTP hai. Ise kisi ke saath share na karein.,hinglish,safe,none,synthetic,safe_otp_hi
+safe_deliv_en_30,text,Your order has been shipped and will arrive by 02-Dec. Track in the official app.,en,safe,none,synthetic,safe_deliv_en
+job_hi_1_12,text,Ghar baithe roz Rs 25000 kamayein! Abhi join karein: http://bit.ly/jIgtBum,hinglish,scam,job_offer,synthetic,job_hi_1
+safe_debit_en_0,text,Rs 5000 debited from your HDFC A/c on 04-Dec. Available balance updated.,en,safe,none,synthetic,safe_debit_en
+safe_debit_en_38,text,Rs 10000 debited from your PNB A/c on 01-Dec. Available balance updated.,en,safe,none,synthetic,safe_debit_en
+lot_hi_1_12,text,Badhai ho Tanveer! Aapne Rs 5000 ki lottery jeeti hai. Claim karein: http://bit.ly/YSCaQRH,hinglish,scam,lottery,synthetic,lot_hi_1
+cour_en_1_7,text,Your parcel is held. Pay Rs 25 customs fee to release: http://bit.ly/sbSYUFi,en,scam,courier,synthetic,cour_en_1
+safe_deliv_en_25,text,Your order has been shipped and will arrive by 04-Dec. Track in the official app.,en,safe,none,synthetic,safe_deliv_en
+job_en_1_20,text,Earn Rs 50000 daily from home! Just like videos. WhatsApp now: http://canara-kyc-update.info/login,en,scam,job_offer,synthetic,job_en_1
+safe_otp_hi_31,text,338564 aapka SBI login OTP hai. Ise kisi ke saath share na karein.,hinglish,safe,none,synthetic,safe_otp_hi
+safe_friend_en_10,text,"Hi Manan, are we meeting at Gandhinagar at 6 pm today?",en,safe,none,synthetic,safe_friend_en
+lot_en_1_26,text,Congratulations Upma! You won Rs 10000 in lucky draw. Claim now: http://icici.secure-verify.top/685,en,scam,lottery,synthetic,lot_en_1
+safe_friend_hi_20,text,"Umang, kal subah Tiruppur pe milte hain, theek hai?",hinglish,safe,none,synthetic,safe_friend_hi
+safe_friend_hi_23,text,"Niharika, kal subah Bally pe milte hain, theek hai?",hinglish,safe,none,synthetic,safe_friend_hi
+kyc_hi_1_0,text,Priya aapka PNB account band ho jayega. Abhi KYC update karein: http://pnb-kyc-update.xyz/login,hinglish,scam,bank_kyc,synthetic,kyc_hi_1
+lot_hi_2_28,text,बधाई हो Fiyaz! आपने 100000 रुपये की लॉटरी जीती है। अभी क्लेम करें: http://bit.ly/fecldOh,hi,scam,lottery,synthetic,lot_hi_2
+job_en_1_3,text,Earn Rs 5000 daily from home! Just like videos. WhatsApp now: http://icici-kyc-update.click/login,en,scam,job_offer,synthetic,job_en_1
+safe_otp_en_19,text,834764 is your OTP for Canara login. Do not share it with anyone.,en,safe,none,synthetic,safe_otp_en
+cour_en_1_24,text,Your parcel is held. Pay Rs 49 customs fee to release: http://sbi-kyc-update.top/login,en,scam,courier,synthetic,cour_en_1
+job_hi_1_23,text,Ghar baithe roz Rs 10000 kamayein! Abhi join karein: http://sbi.secure-verify.click/476,hinglish,scam,job_offer,synthetic,job_hi_1
+lot_hi_1_21,text,Badhai ho Isaac! Aapne Rs 25000 ki lottery jeeti hai. Claim karein: http://pnb-kyc-update.top/login,hinglish,scam,lottery,synthetic,lot_hi_1
+lot_en_1_25,text,Congratulations Ranveer! You won Rs 100000 in lucky draw. Claim now: http://bit.ly/QMrEDAd,en,scam,lottery,synthetic,lot_en_1
+job_hi_1_38,text,Ghar baithe roz Rs 10000 kamayein! Abhi join karein: http://canara.secure-verify.click/815,hinglish,scam,job_offer,synthetic,job_hi_1
+safe_otp_hi_14,text,802571 aapka HDFC login OTP hai. Ise kisi ke saath share na karein.,hinglish,safe,none,synthetic,safe_otp_hi
+safe_friend_hi_32,text,"Idika, kal subah Bareilly pe milte hain, theek hai?",hinglish,safe,none,synthetic,safe_friend_hi
+cour_en_1_12,text,Your parcel is held. Pay Rs 99 customs fee to release: http://canara.secure-verify.xyz/854,en,scam,courier,synthetic,cour_en_1
+safe_friend_hi_37,text,"Ekiya, kal subah Kavali pe milte hain, theek hai?",hinglish,safe,none,synthetic,safe_friend_hi
+safe_deliv_en_2,text,Your order has been shipped and will arrive by 05-Dec. Track in the official app.,en,safe,none,synthetic,safe_deliv_en
+kyc_hi_2_21,text,आपका ICICI खाता आज बंद हो जाएगा। तुरंत KYC अपडेट करें: http://icici-kyc-update.online/login,hi,scam,bank_kyc,synthetic,kyc_hi_2
+otp_hi_1_30,text,"Canara se bol raha hun. Rs 100000 cut ho raha hai, rokne ke liye OTP 338596 batayein.",hinglish,scam,otp_fraud,synthetic,otp_hi_1
+safe_debit_en_32,text,Rs 25000 debited from your Axis A/c on 02-Dec. Available balance updated.,en,safe,none,synthetic,safe_debit_en
+safe_debit_en_20,text,Rs 25000 debited from your ICICI A/c on 03-Dec. Available balance updated.,en,safe,none,synthetic,safe_debit_en
+kyc_hi_1_22,text,Priya aapka PNB account band ho jayega. Abhi KYC update karein: http://pnb-kyc-update.online/login,hinglish,scam,bank_kyc,synthetic,kyc_hi_1
+safe_deliv_en_9,text,Your order has been shipped and will arrive by 01-Dec. Track in the official app.,en,safe,none,synthetic,safe_deliv_en
+safe_friend_en_18,text,"Hi Nidra, are we meeting at Bilaspur at 6 pm today?",en,safe,none,synthetic,safe_friend_en
+lot_hi_1_16,text,Badhai ho Janani! Aapne Rs 5000 ki lottery jeeti hai. Claim karein: http://sbi.secure-verify.info/517,hinglish,scam,lottery,synthetic,lot_hi_1
+lot_en_1_11,text,Congratulations Chandani! You won Rs 25000 in lucky draw. Claim now: http://hdfc.secure-verify.info/767,en,scam,lottery,synthetic,lot_en_1
+otp_hi_1_5,text,"ICICI se bol raha hun. Rs 100000 cut ho raha hai, rokne ke liye OTP 231250 batayein.",hinglish,scam,otp_fraud,synthetic,otp_hi_1
+otp_hi_1_6,text,"Canara se bol raha hun. Rs 100000 cut ho raha hai, rokne ke liye OTP 276827 batayein.",hinglish,scam,otp_fraud,synthetic,otp_hi_1
+cour_hi_1_23,text,Aapka parcel ruka hai. Rs 49 fee bharein: http://pnb.secure-verify.click/934,hinglish,scam,courier,synthetic,cour_hi_1
+lot_hi_1_24,text,Badhai ho Devansh! Aapne Rs 10000 ki lottery jeeti hai. Claim karein: http://icici-kyc-update.xyz/login,hinglish,scam,lottery,synthetic,lot_hi_1
+lot_en_1_13,text,Congratulations Tristan! You won Rs 50000 in lucky draw. Claim now: http://canara.secure-verify.top/437,en,scam,lottery,synthetic,lot_en_1
+lot_hi_1_11,text,Badhai ho Aadi! Aapne Rs 50000 ki lottery jeeti hai. Claim karein: http://canara-kyc-update.click/login,hinglish,scam,lottery,synthetic,lot_hi_1
+cour_hi_1_21,text,Aapka parcel ruka hai. Rs 99 fee bharein: http://pnb-kyc-update.click/login,hinglish,scam,courier,synthetic,cour_hi_1
+safe_otp_hi_18,text,573209 aapka Axis login OTP hai. Ise kisi ke saath share na karein.,hinglish,safe,none,synthetic,safe_otp_hi
+kyc_hi_1_9,text,Priya aapka PNB account band ho jayega. Abhi KYC update karein: http://pnb-kyc-update.click/login,hinglish,scam,bank_kyc,synthetic,kyc_hi_1
+job_en_1_19,text,Earn Rs 50000 daily from home! Just like videos. WhatsApp now: http://pnb.secure-verify.online/483,en,scam,job_offer,synthetic,job_en_1
+otp_en_1_3,text,This is SBI support. Share the OTP 398910 sent to your phone to stop a Rs 100000 debit.,en,scam,otp_fraud,synthetic,otp_en_1
+lot_en_1_10,text,Congratulations Yashica! You won Rs 25000 in lucky draw. Claim now: http://bit.ly/coWbsra,en,scam,lottery,synthetic,lot_en_1
+kyc_hi_2_30,text,आपका PNB खाता आज बंद हो जाएगा। तुरंत KYC अपडेट करें: http://pnb.secure-verify.click/819,hi,scam,bank_kyc,synthetic,kyc_hi_2
+kyc_en_1_30,text,"Dear customer, your ICICI account will be blocked today. Update KYC now: http://icici-kyc-update.online/login",en,scam,bank_kyc,synthetic,kyc_en_1
+kyc_hi_2_3,text,आपका Canara खाता आज बंद हो जाएगा। तुरंत KYC अपडेट करें: http://canara.secure-verify.top/165,hi,scam,bank_kyc,synthetic,kyc_hi_2
+cour_en_1_33,text,Your parcel is held. Pay Rs 25 customs fee to release: http://bit.ly/ZoGdIcf,en,scam,courier,synthetic,cour_en_1
+kyc_hi_1_10,text,Priya aapka Canara account band ho jayega. Abhi KYC update karein: http://canara.secure-verify.top/378,hinglish,scam,bank_kyc,synthetic,kyc_hi_1
+safe_otp_en_17,text,200219 is your OTP for PNB login. Do not share it with anyone.,en,safe,none,synthetic,safe_otp_en
+kyc_en_1_24,text,"Dear customer, your Axis account will be blocked today. Update KYC now: http://axis-kyc-update.xyz/login",en,scam,bank_kyc,synthetic,kyc_en_1
+safe_deliv_en_24,text,Your order has been shipped and will arrive by 06-Dec. Track in the official app.,en,safe,none,synthetic,safe_deliv_en
+otp_hi_1_7,text,"PNB se bol raha hun. Rs 100000 cut ho raha hai, rokne ke liye OTP 734534 batayein.",hinglish,scam,otp_fraud,synthetic,otp_hi_1
+lot_en_1_8,text,Congratulations Arjun! You won Rs 5000 in lucky draw. Claim now: http://icici.secure-verify.info/605,en,scam,lottery,synthetic,lot_en_1
+lot_en_1_33,text,Congratulations Bina! You won Rs 5000 in lucky draw. Claim now: http://bit.ly/kQkJRTN,en,scam,lottery,synthetic,lot_en_1
+safe_friend_hi_6,text,"Mitali, kal subah Noida pe milte hain, theek hai?",hinglish,safe,none,synthetic,safe_friend_hi
+job_en_1_2,text,Earn Rs 50000 daily from home! Just like videos. WhatsApp now: http://pnb-kyc-update.top/login,en,scam,job_offer,synthetic,job_en_1
+job_hi_1_32,text,Ghar baithe roz Rs 50000 kamayein! Abhi join karein: http://bit.ly/QFsvERj,hinglish,scam,job_offer,synthetic,job_hi_1
+safe_friend_en_7,text,"Hi Kiaan, are we meeting at Jodhpur at 6 pm today?",en,safe,none,synthetic,safe_friend_en
+otp_en_1_33,text,This is SBI support. Share the OTP 374492 sent to your phone to stop a Rs 100000 debit.,en,scam,otp_fraud,synthetic,otp_en_1
+safe_deliv_en_22,text,Your order has been shipped and will arrive by 06-Dec. Track in the official app.,en,safe,none,synthetic,safe_deliv_en
+safe_otp_en_32,text,393448 is your OTP for Axis login. Do not share it with anyone.,en,safe,none,synthetic,safe_otp_en
+kyc_hi_1_28,text,Priya aapka Canara account band ho jayega. Abhi KYC update karein: http://canara-kyc-update.click/login,hinglish,scam,bank_kyc,synthetic,kyc_hi_1
+job_hi_1_8,text,Ghar baithe roz Rs 25000 kamayein! Abhi join karein: http://bit.ly/wYsFwVn,hinglish,scam,job_offer,synthetic,job_hi_1
+lot_hi_2_15,text,बधाई हो Neelima! आपने 5000 रुपये की लॉटरी जीती है। अभी क्लेम करें: http://pnb.secure-verify.click/190,hi,scam,lottery,synthetic,lot_hi_2
+safe_friend_en_35,text,"Hi Owen, are we meeting at Bareilly at 6 pm today?",en,safe,none,synthetic,safe_friend_en
+job_hi_1_30,text,Ghar baithe roz Rs 10000 kamayein! Abhi join karein: http://canara-kyc-update.online/login,hinglish,scam,job_offer,synthetic,job_hi_1
+job_en_1_12,text,Earn Rs 10000 daily from home! Just like videos. WhatsApp now: http://icici.secure-verify.online/789,en,scam,job_offer,synthetic,job_en_1
+otp_en_1_2,text,This is PNB support. Share the OTP 362147 sent to your phone to stop a Rs 100000 debit.,en,scam,otp_fraud,synthetic,otp_en_1
+kyc_hi_1_36,text,Priya aapka Canara account band ho jayega. Abhi KYC update karein: http://canara.secure-verify.xyz/897,hinglish,scam,bank_kyc,synthetic,kyc_hi_1
+cour_hi_1_18,text,Aapka parcel ruka hai. Rs 25 fee bharein: http://hdfc-kyc-update.top/login,hinglish,scam,courier,synthetic,cour_hi_1
+safe_otp_en_10,text,396020 is your OTP for HDFC login. Do not share it with anyone.,en,safe,none,synthetic,safe_otp_en
+safe_debit_en_15,text,Rs 100000 debited from your HDFC A/c on 05-Dec. Available balance updated.,en,safe,none,synthetic,safe_debit_en
+safe_deliv_en_31,text,Your order has been shipped and will arrive by 03-Dec. Track in the official app.,en,safe,none,synthetic,safe_deliv_en
+lot_hi_1_35,text,Badhai ho Bishakha! Aapne Rs 25000 ki lottery jeeti hai. Claim karein: http://bit.ly/VQZQwNF,hinglish,scam,lottery,synthetic,lot_hi_1
+lot_hi_2_21,text,बधाई हो Hritik! आपने 25000 रुपये की लॉटरी जीती है। अभी क्लेम करें: http://bit.ly/eAtkumL,hi,scam,lottery,synthetic,lot_hi_2
+otp_hi_1_4,text,"ICICI se bol raha hun. Rs 10000 cut ho raha hai, rokne ke liye OTP 644103 batayein.",hinglish,scam,otp_fraud,synthetic,otp_hi_1
+safe_deliv_en_14,text,Your order has been shipped and will arrive by 06-Dec. Track in the official app.,en,safe,none,synthetic,safe_deliv_en
+job_en_1_11,text,Earn Rs 10000 daily from home! Just like videos. WhatsApp now: http://canara.secure-verify.xyz/844,en,scam,job_offer,synthetic,job_en_1
+lot_en_1_18,text,Congratulations Amol! You won Rs 10000 in lucky draw. Claim now: http://bit.ly/bHuXrGS,en,scam,lottery,synthetic,lot_en_1
+cour_hi_1_9,text,Aapka parcel ruka hai. Rs 49 fee bharein: http://bit.ly/wfBZxDg,hinglish,scam,courier,synthetic,cour_hi_1
+job_hi_1_24,text,Ghar baithe roz Rs 5000 kamayein! Abhi join karein: http://bit.ly/TrKCMgz,hinglish,scam,job_offer,synthetic,job_hi_1
+safe_debit_en_19,text,Rs 100000 debited from your PNB A/c on 02-Dec. Available balance updated.,en,safe,none,synthetic,safe_debit_en
+kyc_hi_2_37,text,आपका SBI खाता आज बंद हो जाएगा। तुरंत KYC अपडेट करें: http://bit.ly/nocsfLw,hi,scam,bank_kyc,synthetic,kyc_hi_2
+safe_otp_en_0,text,111901 is your OTP for Canara login. Do not share it with anyone.,en,safe,none,synthetic,safe_otp_en
+safe_friend_en_20,text,"Hi Hema, are we meeting at Jabalpur at 6 pm today?",en,safe,none,synthetic,safe_friend_en
+kyc_hi_1_27,text,Priya aapka Canara account band ho jayega. Abhi KYC update karein: http://canara.secure-verify.click/619,hinglish,scam,bank_kyc,synthetic,kyc_hi_1
+safe_friend_en_15,text,"Hi Maanav, are we meeting at Ulhasnagar at 6 pm today?",en,safe,none,synthetic,safe_friend_en
+safe_debit_en_33,text,Rs 10000 debited from your Axis A/c on 03-Dec. Available balance updated.,en,safe,none,synthetic,safe_debit_en
+lot_hi_2_30,text,बधाई हो Xavier! आपने 100000 रुपये की लॉटरी जीती है। अभी क्लेम करें: http://sbi-kyc-update.click/login,hi,scam,lottery,synthetic,lot_hi_2
+safe_otp_en_18,text,556112 is your OTP for PNB login. Do not share it with anyone.,en,safe,none,synthetic,safe_otp_en
+safe_debit_en_37,text,Rs 5000 debited from your SBI A/c on 05-Dec. Available balance updated.,en,safe,none,synthetic,safe_debit_en
+job_en_1_37,text,Earn Rs 50000 daily from home! Just like videos. WhatsApp now: http://bit.ly/ZOqvavp,en,scam,job_offer,synthetic,job_en_1
+lot_hi_1_26,text,Badhai ho Ekansh! Aapne Rs 5000 ki lottery jeeti hai. Claim karein: http://bit.ly/JcfbOVx,hinglish,scam,lottery,synthetic,lot_hi_1
+lot_hi_1_30,text,Badhai ho Triveni! Aapne Rs 100000 ki lottery jeeti hai. Claim karein: http://bit.ly/PuEGVHD,hinglish,scam,lottery,synthetic,lot_hi_1
+cour_hi_1_25,text,Aapka parcel ruka hai. Rs 99 fee bharein: http://sbi.secure-verify.xyz/515,hinglish,scam,courier,synthetic,cour_hi_1
+safe_deliv_en_35,text,Your order has been shipped and will arrive by 01-Dec. Track in the official app.,en,safe,none,synthetic,safe_deliv_en
+lot_hi_2_14,text,बधाई हो Robert! आपने 5000 रुपये की लॉटरी जीती है। अभी क्लेम करें: http://canara.secure-verify.click/217,hi,scam,lottery,synthetic,lot_hi_2
+job_hi_1_27,text,Ghar baithe roz Rs 10000 kamayein! Abhi join karein: http://canara.secure-verify.click/539,hinglish,scam,job_offer,synthetic,job_hi_1
+lot_hi_2_17,text,बधाई हो Imaran! आपने 5000 रुपये की लॉटरी जीती है। अभी क्लेम करें: http://bit.ly/aUENmwy,hi,scam,lottery,synthetic,lot_hi_2
+safe_otp_hi_3,text,284084 aapka HDFC login OTP hai. Ise kisi ke saath share na karein.,hinglish,safe,none,synthetic,safe_otp_hi
+kyc_hi_2_14,text,आपका SBI खाता आज बंद हो जाएगा। तुरंत KYC अपडेट करें: http://sbi-kyc-update.info/login,hi,scam,bank_kyc,synthetic,kyc_hi_2
+safe_friend_en_25,text,"Hi Vedant, are we meeting at Visakhapatnam at 6 pm today?",en,safe,none,synthetic,safe_friend_en
+lot_hi_1_15,text,Badhai ho Jairaj! Aapne Rs 10000 ki lottery jeeti hai. Claim karein: http://bit.ly/nouvuNn,hinglish,scam,lottery,synthetic,lot_hi_1
+job_hi_1_21,text,Ghar baithe roz Rs 25000 kamayein! Abhi join karein: http://bit.ly/ucpDOAv,hinglish,scam,job_offer,synthetic,job_hi_1
+otp_en_1_1,text,This is HDFC support. Share the OTP 627335 sent to your phone to stop a Rs 25000 debit.,en,scam,otp_fraud,synthetic,otp_en_1
+safe_deliv_en_29,text,Your order has been shipped and will arrive by 01-Dec. Track in the official app.,en,safe,none,synthetic,safe_deliv_en
+safe_friend_hi_15,text,"Warda, kal subah Chandigarh pe milte hain, theek hai?",hinglish,safe,none,synthetic,safe_friend_hi
+lot_en_1_14,text,Congratulations Pranav! You won Rs 25000 in lucky draw. Claim now: http://axis-kyc-update.info/login,en,scam,lottery,synthetic,lot_en_1
+otp_hi_1_0,text,"SBI se bol raha hun. Rs 50000 cut ho raha hai, rokne ke liye OTP 530749 batayein.",hinglish,scam,otp_fraud,synthetic,otp_hi_1
+safe_otp_hi_23,text,792687 aapka HDFC login OTP hai. Ise kisi ke saath share na karein.,hinglish,safe,none,synthetic,safe_otp_hi
+lot_en_1_12,text,Congratulations Balveer! You won Rs 50000 in lucky draw. Claim now: http://axis.secure-verify.xyz/581,en,scam,lottery,synthetic,lot_en_1
+job_hi_1_1,text,Ghar baithe roz Rs 50000 kamayein! Abhi join karein: http://icici-kyc-update.info/login,hinglish,scam,job_offer,synthetic,job_hi_1
+otp_hi_1_33,text,"Canara se bol raha hun. Rs 25000 cut ho raha hai, rokne ke liye OTP 258787 batayein.",hinglish,scam,otp_fraud,synthetic,otp_hi_1
+lot_hi_1_25,text,Badhai ho Rajeshri! Aapne Rs 25000 ki lottery jeeti hai. Claim karein: http://pnb.secure-verify.xyz/587,hinglish,scam,lottery,synthetic,lot_hi_1
+lot_hi_1_6,text,Badhai ho Utkarsh! Aapne Rs 50000 ki lottery jeeti hai. Claim karein: http://canara.secure-verify.xyz/402,hinglish,scam,lottery,synthetic,lot_hi_1
+kyc_hi_1_11,text,Priya aapka ICICI account band ho jayega. Abhi KYC update karein: http://icici.secure-verify.click/617,hinglish,scam,bank_kyc,synthetic,kyc_hi_1
+otp_hi_1_17,text,"PNB se bol raha hun. Rs 5000 cut ho raha hai, rokne ke liye OTP 512344 batayein.",hinglish,scam,otp_fraud,synthetic,otp_hi_1
+safe_deliv_en_13,text,Your order has been shipped and will arrive by 02-Dec. Track in the official app.,en,safe,none,synthetic,safe_deliv_en
+kyc_hi_2_27,text,आपका Axis खाता आज बंद हो जाएगा। तुरंत KYC अपडेट करें: http://axis.secure-verify.top/807,hi,scam,bank_kyc,synthetic,kyc_hi_2
+cour_en_1_25,text,Your parcel is held. Pay Rs 99 customs fee to release: http://sbi.secure-verify.top/625,en,scam,courier,synthetic,cour_en_1
+safe_otp_en_36,text,670968 is your OTP for PNB login. Do not share it with anyone.,en,safe,none,synthetic,safe_otp_en
+safe_debit_en_22,text,Rs 10000 debited from your Canara A/c on 05-Dec. Available balance updated.,en,safe,none,synthetic,safe_debit_en
+safe_friend_hi_18,text,"Darika, kal subah Siwan pe milte hain, theek hai?",hinglish,safe,none,synthetic,safe_friend_hi
+safe_friend_en_4,text,"Hi Netra, are we meeting at Nandyal at 6 pm today?",en,safe,none,synthetic,safe_friend_en
+safe_otp_hi_32,text,820442 aapka PNB login OTP hai. Ise kisi ke saath share na karein.,hinglish,safe,none,synthetic,safe_otp_hi
+otp_en_1_25,text,This is HDFC support. Share the OTP 793024 sent to your phone to stop a Rs 5000 debit.,en,scam,otp_fraud,synthetic,otp_en_1
+cour_en_1_37,text,Your parcel is held. Pay Rs 49 customs fee to release: http://bit.ly/wJJLdmb,en,scam,courier,synthetic,cour_en_1
+kyc_hi_1_21,text,Priya aapka HDFC account band ho jayega. Abhi KYC update karein: http://hdfc-kyc-update.online/login,hinglish,scam,bank_kyc,synthetic,kyc_hi_1
+safe_friend_hi_28,text,"Tamanna, kal subah Miryalaguda pe milte hain, theek hai?",hinglish,safe,none,synthetic,safe_friend_hi
+kyc_hi_2_9,text,आपका SBI खाता आज बंद हो जाएगा। तुरंत KYC अपडेट करें: http://bit.ly/dkMAmNg,hi,scam,bank_kyc,synthetic,kyc_hi_2
+cour_hi_1_37,text,Aapka parcel ruka hai. Rs 49 fee bharein: http://hdfc.secure-verify.top/857,hinglish,scam,courier,synthetic,cour_hi_1
+cour_en_1_31,text,Your parcel is held. Pay Rs 25 customs fee to release: http://axis-kyc-update.info/login,en,scam,courier,synthetic,cour_en_1
+job_hi_1_0,text,Ghar baithe roz Rs 5000 kamayein! Abhi join karein: http://bit.ly/FEEnwin,hinglish,scam,job_offer,synthetic,job_hi_1
+lot_hi_2_1,text,बधाई हो Samarth! आपने 25000 रुपये की लॉटरी जीती है। अभी क्लेम करें: http://canara.secure-verify.xyz/284,hi,scam,lottery,synthetic,lot_hi_2
+lot_hi_1_17,text,Badhai ho Anmol! Aapne Rs 5000 ki lottery jeeti hai. Claim karein: http://hdfc.secure-verify.online/341,hinglish,scam,lottery,synthetic,lot_hi_1
+otp_en_1_17,text,This is Canara support. Share the OTP 469412 sent to your phone to stop a Rs 10000 debit.,en,scam,otp_fraud,synthetic,otp_en_1
+kyc_en_1_16,text,"Dear customer, your ICICI account will be blocked today. Update KYC now: http://icici.secure-verify.top/621",en,scam,bank_kyc,synthetic,kyc_en_1
+otp_en_1_36,text,This is Canara support. Share the OTP 404466 sent to your phone to stop a Rs 100000 debit.,en,scam,otp_fraud,synthetic,otp_en_1
+safe_otp_en_1,text,489933 is your OTP for HDFC login. Do not share it with anyone.,en,safe,none,synthetic,safe_otp_en
+safe_friend_en_6,text,"Hi Nisha, are we meeting at Nizamabad at 6 pm today?",en,safe,none,synthetic,safe_friend_en
+lot_hi_2_16,text,बधाई हो Fariq! आपने 25000 रुपये की लॉटरी जीती है। अभी क्लेम करें: http://pnb.secure-verify.info/180,hi,scam,lottery,synthetic,lot_hi_2
+safe_friend_en_1,text,"Hi Udant, are we meeting at Rajpur Sonarpur at 6 pm today?",en,safe,none,synthetic,safe_friend_en
+safe_otp_hi_26,text,279130 aapka Canara login OTP hai. Ise kisi ke saath share na karein.,hinglish,safe,none,synthetic,safe_otp_hi
+kyc_en_1_27,text,"Dear customer, your Axis account will be blocked today. Update KYC now: http://axis-kyc-update.xyz/login",en,scam,bank_kyc,synthetic,kyc_en_1
+safe_friend_en_34,text,"Hi Saanvi, are we meeting at Dibrugarh at 6 pm today?",en,safe,none,synthetic,safe_friend_en
+otp_hi_1_15,text,"HDFC se bol raha hun. Rs 100000 cut ho raha hai, rokne ke liye OTP 360330 batayein.",hinglish,scam,otp_fraud,synthetic,otp_hi_1
+safe_deliv_en_11,text,Your order has been shipped and will arrive by 05-Dec. Track in the official app.,en,safe,none,synthetic,safe_deliv_en
+kyc_hi_2_33,text,आपका ICICI खाता आज बंद हो जाएगा। तुरंत KYC अपडेट करें: http://icici-kyc-update.xyz/login,hi,scam,bank_kyc,synthetic,kyc_hi_2
+lot_hi_2_3,text,बधाई हो Vasatika! आपने 10000 रुपये की लॉटरी जीती है। अभी क्लेम करें: http://bit.ly/SwBaeYR,hi,scam,lottery,synthetic,lot_hi_2
+lot_en_1_23,text,Congratulations Mitesh! You won Rs 25000 in lucky draw. Claim now: http://bit.ly/okDbECa,en,scam,lottery,synthetic,lot_en_1
+otp_en_1_21,text,This is PNB support. Share the OTP 474314 sent to your phone to stop a Rs 10000 debit.,en,scam,otp_fraud,synthetic,otp_en_1
+job_hi_1_28,text,Ghar baithe roz Rs 100000 kamayein! Abhi join karein: http://bit.ly/innPqbh,hinglish,scam,job_offer,synthetic,job_hi_1
+safe_otp_hi_34,text,750403 aapka Canara login OTP hai. Ise kisi ke saath share na karein.,hinglish,safe,none,synthetic,safe_otp_hi
+safe_friend_hi_0,text,"Ayushman, kal subah Hubli–Dharwad pe milte hain, theek hai?",hinglish,safe,none,synthetic,safe_friend_hi
+otp_en_1_11,text,This is PNB support. Share the OTP 117233 sent to your phone to stop a Rs 100000 debit.,en,scam,otp_fraud,synthetic,otp_en_1
+lot_en_1_20,text,Congratulations Bachittar! You won Rs 50000 in lucky draw. Claim now: http://sbi-kyc-update.online/login,en,scam,lottery,synthetic,lot_en_1
+job_hi_1_4,text,Ghar baithe roz Rs 10000 kamayein! Abhi join karein: http://canara.secure-verify.info/747,hinglish,scam,job_offer,synthetic,job_hi_1
+safe_otp_hi_24,text,676363 aapka ICICI login OTP hai. Ise kisi ke saath share na karein.,hinglish,safe,none,synthetic,safe_otp_hi
+safe_otp_hi_11,text,700660 aapka ICICI login OTP hai. Ise kisi ke saath share na karein.,hinglish,safe,none,synthetic,safe_otp_hi
+job_hi_1_11,text,Ghar baithe roz Rs 100000 kamayein! Abhi join karein: http://icici.secure-verify.online/599,hinglish,scam,job_offer,synthetic,job_hi_1
+safe_otp_en_31,text,130914 is your OTP for SBI login. Do not share it with anyone.,en,safe,none,synthetic,safe_otp_en
+job_hi_1_19,text,Ghar baithe roz Rs 5000 kamayein! Abhi join karein: http://bit.ly/izpQoch,hinglish,scam,job_offer,synthetic,job_hi_1
+safe_otp_en_37,text,288550 is your OTP for Axis login. Do not share it with anyone.,en,safe,none,synthetic,safe_otp_en
+cour_en_1_2,text,Your parcel is held. Pay Rs 25 customs fee to release: http://bit.ly/OEQEhTm,en,scam,courier,synthetic,cour_en_1
+cour_hi_1_20,text,Aapka parcel ruka hai. Rs 25 fee bharein: http://bit.ly/uvxXTlt,hinglish,scam,courier,synthetic,cour_hi_1
+safe_otp_hi_38,text,112964 aapka Axis login OTP hai. Ise kisi ke saath share na karein.,hinglish,safe,none,synthetic,safe_otp_hi
+kyc_hi_1_3,text,Priya aapka SBI account band ho jayega. Abhi KYC update karein: http://bit.ly/AZLREbq,hinglish,scam,bank_kyc,synthetic,kyc_hi_1
+kyc_en_1_6,text,"Dear customer, your ICICI account will be blocked today. Update KYC now: http://icici-kyc-update.xyz/login",en,scam,bank_kyc,synthetic,kyc_en_1
+safe_otp_en_24,text,845702 is your OTP for PNB login. Do not share it with anyone.,en,safe,none,synthetic,safe_otp_en
+kyc_hi_2_0,text,आपका Axis खाता आज बंद हो जाएगा। तुरंत KYC अपडेट करें: http://axis-kyc-update.online/login,hi,scam,bank_kyc,synthetic,kyc_hi_2
+lot_en_1_2,text,Congratulations Atharv! You won Rs 10000 in lucky draw. Claim now: http://hdfc-kyc-update.top/login,en,scam,lottery,synthetic,lot_en_1
+safe_debit_en_17,text,Rs 25000 debited from your SBI A/c on 01-Dec. Available balance updated.,en,safe,none,synthetic,safe_debit_en
+lot_en_1_39,text,Congratulations Hiral! You won Rs 25000 in lucky draw. Claim now: http://bit.ly/BKqngAX,en,scam,lottery,synthetic,lot_en_1
+cour_hi_1_4,text,Aapka parcel ruka hai. Rs 49 fee bharein: http://axis.secure-verify.click/308,hinglish,scam,courier,synthetic,cour_hi_1
+otp_en_1_15,text,This is PNB support. Share the OTP 505674 sent to your phone to stop a Rs 5000 debit.,en,scam,otp_fraud,synthetic,otp_en_1
+lot_hi_2_7,text,बधाई हो Tanmayi! आपने 5000 रुपये की लॉटरी जीती है। अभी क्लेम करें: http://hdfc.secure-verify.xyz/453,hi,scam,lottery,synthetic,lot_hi_2
+safe_deliv_en_38,text,Your order has been shipped and will arrive by 06-Dec. Track in the official app.,en,safe,none,synthetic,safe_deliv_en
+lot_hi_2_11,text,बधाई हो Ubika! आपने 10000 रुपये की लॉटरी जीती है। अभी क्लेम करें: http://bit.ly/gjrnYlW,hi,scam,lottery,synthetic,lot_hi_2
+otp_en_1_31,text,This is HDFC support. Share the OTP 244383 sent to your phone to stop a Rs 5000 debit.,en,scam,otp_fraud,synthetic,otp_en_1
+otp_en_1_7,text,This is SBI support. Share the OTP 829884 sent to your phone to stop a Rs 25000 debit.,en,scam,otp_fraud,synthetic,otp_en_1
+otp_en_1_0,text,This is ICICI support. Share the OTP 975679 sent to your phone to stop a Rs 25000 debit.,en,scam,otp_fraud,synthetic,otp_en_1
+lot_hi_2_4,text,बधाई हो Gautami! आपने 25000 रुपये की लॉटरी जीती है। अभी क्लेम करें: http://axis.secure-verify.top/478,hi,scam,lottery,synthetic,lot_hi_2
+safe_otp_en_30,text,583388 is your OTP for HDFC login. Do not share it with anyone.,en,safe,none,synthetic,safe_otp_en
+lot_hi_1_34,text,Badhai ho Hemang! Aapne Rs 50000 ki lottery jeeti hai. Claim karein: http://bit.ly/jESzFAD,hinglish,scam,lottery,synthetic,lot_hi_1
+lot_hi_1_27,text,Badhai ho Abhiram! Aapne Rs 5000 ki lottery jeeti hai. Claim karein: http://bit.ly/hlaMats,hinglish,scam,lottery,synthetic,lot_hi_1
+otp_en_1_35,text,This is HDFC support. Share the OTP 949884 sent to your phone to stop a Rs 50000 debit.,en,scam,otp_fraud,synthetic,otp_en_1
+lot_hi_2_23,text,बधाई हो Yuvraj! आपने 50000 रुपये की लॉटरी जीती है। अभी क्लेम करें: http://icici.secure-verify.xyz/417,hi,scam,lottery,synthetic,lot_hi_2
+cour_hi_1_2,text,Aapka parcel ruka hai. Rs 99 fee bharein: http://pnb-kyc-update.online/login,hinglish,scam,courier,synthetic,cour_hi_1
+cour_en_1_1,text,Your parcel is held. Pay Rs 99 customs fee to release: http://bit.ly/hFkGuoi,en,scam,courier,synthetic,cour_en_1
+safe_otp_en_7,text,876644 is your OTP for ICICI login. Do not share it with anyone.,en,safe,none,synthetic,safe_otp_en
+lot_hi_1_22,text,Badhai ho Chatresh! Aapne Rs 10000 ki lottery jeeti hai. Claim karein: http://pnb-kyc-update.xyz/login,hinglish,scam,lottery,synthetic,lot_hi_1
+kyc_hi_1_37,text,Priya aapka Canara account band ho jayega. Abhi KYC update karein: http://bit.ly/IaOEOEj,hinglish,scam,bank_kyc,synthetic,kyc_hi_1
+cour_en_1_30,text,Your parcel is held. Pay Rs 25 customs fee to release: http://sbi.secure-verify.top/769,en,scam,courier,synthetic,cour_en_1
+job_en_1_8,text,Earn Rs 25000 daily from home! Just like videos. WhatsApp now: http://hdfc.secure-verify.click/281,en,scam,job_offer,synthetic,job_en_1
+kyc_hi_2_15,text,आपका PNB खाता आज बंद हो जाएगा। तुरंत KYC अपडेट करें: http://pnb.secure-verify.online/816,hi,scam,bank_kyc,synthetic,kyc_hi_2
+otp_hi_1_14,text,"SBI se bol raha hun. Rs 25000 cut ho raha hai, rokne ke liye OTP 359961 batayein.",hinglish,scam,otp_fraud,synthetic,otp_hi_1
+otp_en_1_14,text,This is Canara support. Share the OTP 631971 sent to your phone to stop a Rs 100000 debit.,en,scam,otp_fraud,synthetic,otp_en_1
+safe_friend_en_33,text,"Hi Chaaya, are we meeting at Katni at 6 pm today?",en,safe,none,synthetic,safe_friend_en
+kyc_en_1_9,text,"Dear customer, your Axis account will be blocked today. Update KYC now: http://axis.secure-verify.top/479",en,scam,bank_kyc,synthetic,kyc_en_1
+safe_friend_en_29,text,"Hi Ronith, are we meeting at Chandigarh at 6 pm today?",en,safe,none,synthetic,safe_friend_en
+safe_friend_en_0,text,"Hi Jeremiah, are we meeting at Ahmedabad at 6 pm today?",en,safe,none,synthetic,safe_friend_en
+job_en_1_22,text,Earn Rs 25000 daily from home! Just like videos. WhatsApp now: http://icici.secure-verify.top/633,en,scam,job_offer,synthetic,job_en_1
+safe_deliv_en_8,text,Your order has been shipped and will arrive by 03-Dec. Track in the official app.,en,safe,none,synthetic,safe_deliv_en
+safe_friend_hi_14,text,"Max, kal subah Bhatpara pe milte hain, theek hai?",hinglish,safe,none,synthetic,safe_friend_hi
+lot_hi_2_25,text,बधाई हो Quincy! आपने 5000 रुपये की लॉटरी जीती है। अभी क्लेम करें: http://bit.ly/ksYlcJy,hi,scam,lottery,synthetic,lot_hi_2
+cour_hi_1_31,text,Aapka parcel ruka hai. Rs 99 fee bharein: http://bit.ly/YPrChiZ,hinglish,scam,courier,synthetic,cour_hi_1
+kyc_hi_1_29,text,Priya aapka Canara account band ho jayega. Abhi KYC update karein: http://canara.secure-verify.info/682,hinglish,scam,bank_kyc,synthetic,kyc_hi_1
+otp_en_1_24,text,This is PNB support. Share the OTP 731718 sent to your phone to stop a Rs 5000 debit.,en,scam,otp_fraud,synthetic,otp_en_1
+safe_debit_en_11,text,Rs 5000 debited from your Axis A/c on 03-Dec. Available balance updated.,en,safe,none,synthetic,safe_debit_en
+safe_deliv_en_37,text,Your order has been shipped and will arrive by 04-Dec. Track in the official app.,en,safe,none,synthetic,safe_deliv_en
+kyc_en_1_28,text,"Dear customer, your PNB account will be blocked today. Update KYC now: http://pnb-kyc-update.top/login",en,scam,bank_kyc,synthetic,kyc_en_1
+job_hi_1_31,text,Ghar baithe roz Rs 5000 kamayein! Abhi join karein: http://bit.ly/hQSlxpF,hinglish,scam,job_offer,synthetic,job_hi_1
+job_hi_1_29,text,Ghar baithe roz Rs 100000 kamayein! Abhi join karein: http://bit.ly/qvUocDz,hinglish,scam,job_offer,synthetic,job_hi_1
+cour_en_1_27,text,Your parcel is held. Pay Rs 49 customs fee to release: http://sbi-kyc-update.top/login,en,scam,courier,synthetic,cour_en_1
+otp_en_1_9,text,This is HDFC support. Share the OTP 216587 sent to your phone to stop a Rs 100000 debit.,en,scam,otp_fraud,synthetic,otp_en_1
+safe_friend_hi_22,text,"Yashodhara, kal subah Hajipur pe milte hain, theek hai?",hinglish,safe,none,synthetic,safe_friend_hi
+cour_hi_1_26,text,Aapka parcel ruka hai. Rs 99 fee bharein: http://sbi.secure-verify.top/184,hinglish,scam,courier,synthetic,cour_hi_1
+job_hi_1_13,text,Ghar baithe roz Rs 50000 kamayein! Abhi join karein: http://pnb-kyc-update.online/login,hinglish,scam,job_offer,synthetic,job_hi_1
+otp_en_1_16,text,This is ICICI support. Share the OTP 868544 sent to your phone to stop a Rs 25000 debit.,en,scam,otp_fraud,synthetic,otp_en_1
+safe_otp_hi_30,text,799891 aapka ICICI login OTP hai. Ise kisi ke saath share na karein.,hinglish,safe,none,synthetic,safe_otp_hi
+safe_deliv_en_20,text,Your order has been shipped and will arrive by 03-Dec. Track in the official app.,en,safe,none,synthetic,safe_deliv_en
+safe_otp_hi_5,text,457311 aapka PNB login OTP hai. Ise kisi ke saath share na karein.,hinglish,safe,none,synthetic,safe_otp_hi
+kyc_hi_2_39,text,आपका PNB खाता आज बंद हो जाएगा। तुरंत KYC अपडेट करें: http://bit.ly/qQEclTZ,hi,scam,bank_kyc,synthetic,kyc_hi_2
+cour_en_1_28,text,Your parcel is held. Pay Rs 49 customs fee to release: http://sbi.secure-verify.xyz/170,en,scam,courier,synthetic,cour_en_1
+otp_hi_1_21,text,"SBI se bol raha hun. Rs 10000 cut ho raha hai, rokne ke liye OTP 680096 batayein.",hinglish,scam,otp_fraud,synthetic,otp_hi_1
+safe_otp_en_35,text,761393 is your OTP for Axis login. Do not share it with anyone.,en,safe,none,synthetic,safe_otp_en
+kyc_hi_1_34,text,Priya aapka HDFC account band ho jayega. Abhi KYC update karein: http://hdfc-kyc-update.online/login,hinglish,scam,bank_kyc,synthetic,kyc_hi_1
+safe_debit_en_30,text,Rs 100000 debited from your ICICI A/c on 05-Dec. Available balance updated.,en,safe,none,synthetic,safe_debit_en
+safe_deliv_en_5,text,Your order has been shipped and will arrive by 03-Dec. Track in the official app.,en,safe,none,synthetic,safe_deliv_en
+safe_otp_en_38,text,947935 is your OTP for SBI login. Do not share it with anyone.,en,safe,none,synthetic,safe_otp_en
+job_en_1_16,text,Earn Rs 100000 daily from home! Just like videos. WhatsApp now: http://bit.ly/RDzBPBC,en,scam,job_offer,synthetic,job_en_1
+safe_friend_en_21,text,"Hi Udant, are we meeting at Loni at 6 pm today?",en,safe,none,synthetic,safe_friend_en
+safe_friend_hi_39,text,"Dipta, kal subah Aizawl pe milte hain, theek hai?",hinglish,safe,none,synthetic,safe_friend_hi
+kyc_en_1_4,text,"Dear customer, your SBI account will be blocked today. Update KYC now: http://sbi.secure-verify.online/448",en,scam,bank_kyc,synthetic,kyc_en_1
+job_en_1_13,text,Earn Rs 50000 daily from home! Just like videos. WhatsApp now: http://hdfc.secure-verify.top/832,en,scam,job_offer,synthetic,job_en_1
+job_hi_1_25,text,Ghar baithe roz Rs 10000 kamayein! Abhi join karein: http://hdfc-kyc-update.online/login,hinglish,scam,job_offer,synthetic,job_hi_1
+safe_friend_en_37,text,"Hi Zehaan, are we meeting at Chapra at 6 pm today?",en,safe,none,synthetic,safe_friend_en
+lot_hi_2_31,text,बधाई हो Guneet! आपने 25000 रुपये की लॉटरी जीती है। अभी क्लेम करें: http://icici-kyc-update.click/login,hi,scam,lottery,synthetic,lot_hi_2
+otp_hi_1_3,text,"HDFC se bol raha hun. Rs 5000 cut ho raha hai, rokne ke liye OTP 260448 batayein.",hinglish,scam,otp_fraud,synthetic,otp_hi_1
+cour_en_1_35,text,Your parcel is held. Pay Rs 25 customs fee to release: http://bit.ly/CQdWjFy,en,scam,courier,synthetic,cour_en_1
+cour_en_1_36,text,Your parcel is held. Pay Rs 25 customs fee to release: http://bit.ly/qQrfgho,en,scam,courier,synthetic,cour_en_1
+safe_friend_hi_24,text,"Gopal, kal subah Alwar pe milte hain, theek hai?",hinglish,safe,none,synthetic,safe_friend_hi
+otp_hi_1_11,text,"Canara se bol raha hun. Rs 5000 cut ho raha hai, rokne ke liye OTP 560959 batayein.",hinglish,scam,otp_fraud,synthetic,otp_hi_1
+safe_debit_en_2,text,Rs 10000 debited from your Axis A/c on 04-Dec. Available balance updated.,en,safe,none,synthetic,safe_debit_en
+kyc_hi_2_12,text,आपका SBI खाता आज बंद हो जाएगा। तुरंत KYC अपडेट करें: http://bit.ly/mrEhlcc,hi,scam,bank_kyc,synthetic,kyc_hi_2
+kyc_hi_1_30,text,Priya aapka SBI account band ho jayega. Abhi KYC update karein: http://sbi.secure-verify.click/315,hinglish,scam,bank_kyc,synthetic,kyc_hi_1
+kyc_en_1_15,text,"Dear customer, your PNB account will be blocked today. Update KYC now: http://bit.ly/VBUJQuV",en,scam,bank_kyc,synthetic,kyc_en_1
+safe_friend_en_16,text,"Hi Damyanti, are we meeting at Khandwa at 6 pm today?",en,safe,none,synthetic,safe_friend_en
+lot_hi_2_5,text,बधाई हो Girindra! आपने 5000 रुपये की लॉटरी जीती है। अभी क्लेम करें: http://bit.ly/VXLwZnf,hi,scam,lottery,synthetic,lot_hi_2
+job_en_1_15,text,Earn Rs 100000 daily from home! Just like videos. WhatsApp now: http://bit.ly/IBQmAKB,en,scam,job_offer,synthetic,job_en_1
+job_en_1_4,text,Earn Rs 25000 daily from home! Just like videos. WhatsApp now: http://icici-kyc-update.online/login,en,scam,job_offer,synthetic,job_en_1
+cour_hi_1_1,text,Aapka parcel ruka hai. Rs 25 fee bharein: http://canara.secure-verify.online/252,hinglish,scam,courier,synthetic,cour_hi_1
+job_en_1_9,text,Earn Rs 25000 daily from home! Just like videos. WhatsApp now: http://canara-kyc-update.online/login,en,scam,job_offer,synthetic,job_en_1
+safe_friend_hi_33,text,"Siddharth, kal subah Ulhasnagar pe milte hain, theek hai?",hinglish,safe,none,synthetic,safe_friend_hi
+kyc_hi_2_8,text,आपका Canara खाता आज बंद हो जाएगा। तुरंत KYC अपडेट करें: http://canara.secure-verify.top/960,hi,scam,bank_kyc,synthetic,kyc_hi_2
+lot_hi_1_1,text,Badhai ho Rohan! Aapne Rs 25000 ki lottery jeeti hai. Claim karein: http://bit.ly/CSSktiy,hinglish,scam,lottery,synthetic,lot_hi_1
+kyc_en_1_0,text,"Dear customer, your Canara account will be blocked today. Update KYC now: http://canara.secure-verify.xyz/859",en,scam,bank_kyc,synthetic,kyc_en_1
+otp_en_1_4,text,This is SBI support. Share the OTP 196168 sent to your phone to stop a Rs 10000 debit.,en,scam,otp_fraud,synthetic,otp_en_1
+cour_hi_1_8,text,Aapka parcel ruka hai. Rs 99 fee bharein: http://hdfc.secure-verify.xyz/864,hinglish,scam,courier,synthetic,cour_hi_1
+kyc_en_1_36,text,"Dear customer, your PNB account will be blocked today. Update KYC now: http://pnb-kyc-update.xyz/login",en,scam,bank_kyc,synthetic,kyc_en_1
+lot_hi_1_13,text,Badhai ho Jagrati! Aapne Rs 5000 ki lottery jeeti hai. Claim karein: http://axis-kyc-update.click/login,hinglish,scam,lottery,synthetic,lot_hi_1
+lot_hi_2_37,text,बधाई हो Yoshita! आपने 100000 रुपये की लॉटरी जीती है। अभी क्लेम करें: http://pnb.secure-verify.xyz/777,hi,scam,lottery,synthetic,lot_hi_2
+safe_otp_hi_8,text,243079 aapka Canara login OTP hai. Ise kisi ke saath share na karein.,hinglish,safe,none,synthetic,safe_otp_hi
+safe_otp_hi_2,text,690984 aapka Canara login OTP hai. Ise kisi ke saath share na karein.,hinglish,safe,none,synthetic,safe_otp_hi
+kyc_en_1_34,text,"Dear customer, your HDFC account will be blocked today. Update KYC now: http://hdfc-kyc-update.top/login",en,scam,bank_kyc,synthetic,kyc_en_1
+lot_hi_1_39,text,Badhai ho Yatin! Aapne Rs 25000 ki lottery jeeti hai. Claim karein: http://sbi-kyc-update.click/login,hinglish,scam,lottery,synthetic,lot_hi_1
+otp_hi_1_12,text,"Axis se bol raha hun. Rs 100000 cut ho raha hai, rokne ke liye OTP 427766 batayein.",hinglish,scam,otp_fraud,synthetic,otp_hi_1
+safe_otp_hi_10,text,496764 aapka Canara login OTP hai. Ise kisi ke saath share na karein.,hinglish,safe,none,synthetic,safe_otp_hi
+lot_hi_2_6,text,बधाई हो Ayush! आपने 50000 रुपये की लॉटरी जीती है। अभी क्लेम करें: http://bit.ly/XMofcjK,hi,scam,lottery,synthetic,lot_hi_2
+kyc_en_1_10,text,"Dear customer, your Canara account will be blocked today. Update KYC now: http://canara-kyc-update.xyz/login",en,scam,bank_kyc,synthetic,kyc_en_1
+job_hi_1_9,text,Ghar baithe roz Rs 25000 kamayein! Abhi join karein: http://bit.ly/yoFrqrg,hinglish,scam,job_offer,synthetic,job_hi_1
+safe_otp_en_26,text,676843 is your OTP for HDFC login. Do not share it with anyone.,en,safe,none,synthetic,safe_otp_en
+lot_hi_1_19,text,Badhai ho Netra! Aapne Rs 100000 ki lottery jeeti hai. Claim karein: http://bit.ly/JQtgAzP,hinglish,scam,lottery,synthetic,lot_hi_1
+kyc_hi_1_18,text,Priya aapka Canara account band ho jayega. Abhi KYC update karein: http://bit.ly/mEkkUMR,hinglish,scam,bank_kyc,synthetic,kyc_hi_1
+safe_friend_en_11,text,"Hi George, are we meeting at Suryapet at 6 pm today?",en,safe,none,synthetic,safe_friend_en
+otp_hi_1_13,text,"Canara se bol raha hun. Rs 25000 cut ho raha hai, rokne ke liye OTP 688933 batayein.",hinglish,scam,otp_fraud,synthetic,otp_hi_1
+safe_otp_hi_13,text,181586 aapka Canara login OTP hai. Ise kisi ke saath share na karein.,hinglish,safe,none,synthetic,safe_otp_hi
+safe_friend_hi_8,text,"Gauri, kal subah Asansol pe milte hain, theek hai?",hinglish,safe,none,synthetic,safe_friend_hi
+cour_hi_1_33,text,Aapka parcel ruka hai. Rs 49 fee bharein: http://bit.ly/GmDQtjq,hinglish,scam,courier,synthetic,cour_hi_1
+kyc_en_1_38,text,"Dear customer, your ICICI account will be blocked today. Update KYC now: http://bit.ly/gnKSUWq",en,scam,bank_kyc,synthetic,kyc_en_1
+safe_friend_en_23,text,"Hi Krishna, are we meeting at Bikaner at 6 pm today?",en,safe,none,synthetic,safe_friend_en
+kyc_hi_2_1,text,आपका Canara खाता आज बंद हो जाएगा। तुरंत KYC अपडेट करें: http://canara-kyc-update.top/login,hi,scam,bank_kyc,synthetic,kyc_hi_2
+safe_friend_hi_25,text,"Praneel, kal subah Delhi pe milte hain, theek hai?",hinglish,safe,none,synthetic,safe_friend_hi
+lot_hi_2_27,text,बधाई हो Advik! आपने 100000 रुपये की लॉटरी जीती है। अभी क्लेम करें: http://axis-kyc-update.xyz/login,hi,scam,lottery,synthetic,lot_hi_2
+otp_en_1_29,text,This is Canara support. Share the OTP 232361 sent to your phone to stop a Rs 50000 debit.,en,scam,otp_fraud,synthetic,otp_en_1
+kyc_hi_1_25,text,Priya aapka ICICI account band ho jayega. Abhi KYC update karein: http://bit.ly/BlLlPSG,hinglish,scam,bank_kyc,synthetic,kyc_hi_1
+kyc_hi_2_10,text,आपका Axis खाता आज बंद हो जाएगा। तुरंत KYC अपडेट करें: http://axis-kyc-update.top/login,hi,scam,bank_kyc,synthetic,kyc_hi_2
+job_hi_1_5,text,Ghar baithe roz Rs 100000 kamayein! Abhi join karein: http://hdfc.secure-verify.xyz/683,hinglish,scam,job_offer,synthetic,job_hi_1
+safe_friend_en_14,text,"Hi Champak, are we meeting at Madhyamgram at 6 pm today?",en,safe,none,synthetic,safe_friend_en
+safe_otp_en_2,text,385192 is your OTP for HDFC login. Do not share it with anyone.,en,safe,none,synthetic,safe_otp_en
+lot_en_1_28,text,Congratulations Gunbir! You won Rs 50000 in lucky draw. Claim now: http://hdfc-kyc-update.info/login,en,scam,lottery,synthetic,lot_en_1
+kyc_hi_2_13,text,आपका Canara खाता आज बंद हो जाएगा। तुरंत KYC अपडेट करें: http://canara-kyc-update.xyz/login,hi,scam,bank_kyc,synthetic,kyc_hi_2
+safe_deliv_en_18,text,Your order has been shipped and will arrive by 03-Dec. Track in the official app.,en,safe,none,synthetic,safe_deliv_en
+cour_hi_1_38,text,Aapka parcel ruka hai. Rs 25 fee bharein: http://sbi.secure-verify.click/555,hinglish,scam,courier,synthetic,cour_hi_1
+lot_hi_1_4,text,Badhai ho Laban! Aapne Rs 10000 ki lottery jeeti hai. Claim karein: http://icici.secure-verify.top/735,hinglish,scam,lottery,synthetic,lot_hi_1
+kyc_hi_1_13,text,Priya aapka ICICI account band ho jayega. Abhi KYC update karein: http://bit.ly/yHjDAVZ,hinglish,scam,bank_kyc,synthetic,kyc_hi_1
+safe_friend_en_28,text,"Hi Hiral, are we meeting at Serampore at 6 pm today?",en,safe,none,synthetic,safe_friend_en
+safe_debit_en_3,text,Rs 50000 debited from your HDFC A/c on 01-Dec. Available balance updated.,en,safe,none,synthetic,safe_debit_en
+cour_en_1_26,text,Your parcel is held. Pay Rs 49 customs fee to release: http://pnb-kyc-update.online/login,en,scam,courier,synthetic,cour_en_1
+job_en_1_10,text,Earn Rs 100000 daily from home! Just like videos. WhatsApp now: http://axis-kyc-update.click/login,en,scam,job_offer,synthetic,job_en_1
+safe_otp_hi_0,text,703656 aapka HDFC login OTP hai. Ise kisi ke saath share na karein.,hinglish,safe,none,synthetic,safe_otp_hi
+lot_hi_2_19,text,बधाई हो Siya! आपने 10000 रुपये की लॉटरी जीती है। अभी क्लेम करें: http://bit.ly/MEpUINg,hi,scam,lottery,synthetic,lot_hi_2
+kyc_hi_2_22,text,आपका PNB खाता आज बंद हो जाएगा। तुरंत KYC अपडेट करें: http://pnb.secure-verify.online/576,hi,scam,bank_kyc,synthetic,kyc_hi_2
+lot_hi_1_5,text,Badhai ho Chameli! Aapne Rs 5000 ki lottery jeeti hai. Claim karein: http://canara.secure-verify.click/907,hinglish,scam,lottery,synthetic,lot_hi_1
+job_hi_1_17,text,Ghar baithe roz Rs 5000 kamayein! Abhi join karein: http://canara.secure-verify.top/995,hinglish,scam,job_offer,synthetic,job_hi_1
+lot_hi_2_35,text,बधाई हो Harita! आपने 25000 रुपये की लॉटरी जीती है। अभी क्लेम करें: http://sbi-kyc-update.click/login,hi,scam,lottery,synthetic,lot_hi_2
+lot_en_1_1,text,Congratulations Mitesh! You won Rs 25000 in lucky draw. Claim now: http://canara-kyc-update.xyz/login,en,scam,lottery,synthetic,lot_en_1
+lot_en_1_21,text,Congratulations Utkarsh! You won Rs 50000 in lucky draw. Claim now: http://pnb.secure-verify.online/954,en,scam,lottery,synthetic,lot_en_1
+job_en_1_7,text,Earn Rs 25000 daily from home! Just like videos. WhatsApp now: http://icici.secure-verify.info/239,en,scam,job_offer,synthetic,job_en_1
+cour_en_1_32,text,Your parcel is held. Pay Rs 25 customs fee to release: http://axis.secure-verify.online/644,en,scam,courier,synthetic,cour_en_1
+safe_deliv_en_16,text,Your order has been shipped and will arrive by 06-Dec. Track in the official app.,en,safe,none,synthetic,safe_deliv_en
+otp_hi_1_34,text,"Axis se bol raha hun. Rs 50000 cut ho raha hai, rokne ke liye OTP 862736 batayein.",hinglish,scam,otp_fraud,synthetic,otp_hi_1
+safe_deliv_en_0,text,Your order has been shipped and will arrive by 06-Dec. Track in the official app.,en,safe,none,synthetic,safe_deliv_en
+safe_otp_en_15,text,540208 is your OTP for Canara login. Do not share it with anyone.,en,safe,none,synthetic,safe_otp_en
+safe_debit_en_8,text,Rs 100000 debited from your SBI A/c on 01-Dec. Available balance updated.,en,safe,none,synthetic,safe_debit_en
+safe_debit_en_12,text,Rs 100000 debited from your Axis A/c on 03-Dec. Available balance updated.,en,safe,none,synthetic,safe_debit_en
+cour_hi_1_19,text,Aapka parcel ruka hai. Rs 49 fee bharein: http://bit.ly/SBiIcWh,hinglish,scam,courier,synthetic,cour_hi_1
+lot_hi_1_23,text,Badhai ho Hemang! Aapne Rs 25000 ki lottery jeeti hai. Claim karein: http://hdfc-kyc-update.xyz/login,hinglish,scam,lottery,synthetic,lot_hi_1
+safe_otp_en_14,text,101533 is your OTP for Axis login. Do not share it with anyone.,en,safe,none,synthetic,safe_otp_en
+safe_debit_en_10,text,Rs 10000 debited from your SBI A/c on 06-Dec. Available balance updated.,en,safe,none,synthetic,safe_debit_en
+safe_debit_en_5,text,Rs 5000 debited from your ICICI A/c on 05-Dec. Available balance updated.,en,safe,none,synthetic,safe_debit_en
+job_en_1_23,text,Earn Rs 5000 daily from home! Just like videos. WhatsApp now: http://axis.secure-verify.click/168,en,scam,job_offer,synthetic,job_en_1
+lot_hi_2_8,text,बधाई हो Hemangini! आपने 25000 रुपये की लॉटरी जीती है। अभी क्लेम करें: http://bit.ly/wxezZVE,hi,scam,lottery,synthetic,lot_hi_2
+job_en_1_6,text,Earn Rs 50000 daily from home! Just like videos. WhatsApp now: http://bit.ly/qZuqapd,en,scam,job_offer,synthetic,job_en_1
+otp_hi_1_2,text,"Canara se bol raha hun. Rs 100000 cut ho raha hai, rokne ke liye OTP 905077 batayein.",hinglish,scam,otp_fraud,synthetic,otp_hi_1
+safe_friend_en_26,text,"Hi Rachana, are we meeting at Chandigarh at 6 pm today?",en,safe,none,synthetic,safe_friend_en
+cour_hi_1_14,text,Aapka parcel ruka hai. Rs 99 fee bharein: http://icici-kyc-update.top/login,hinglish,scam,courier,synthetic,cour_hi_1
+safe_debit_en_18,text,Rs 25000 debited from your ICICI A/c on 05-Dec. Available balance updated.,en,safe,none,synthetic,safe_debit_en
+job_en_1_33,text,Earn Rs 10000 daily from home! Just like videos. WhatsApp now: http://hdfc.secure-verify.xyz/287,en,scam,job_offer,synthetic,job_en_1
+safe_otp_hi_28,text,489043 aapka Axis login OTP hai. Ise kisi ke saath share na karein.,hinglish,safe,none,synthetic,safe_otp_hi
+otp_en_1_27,text,This is Axis support. Share the OTP 556068 sent to your phone to stop a Rs 25000 debit.,en,scam,otp_fraud,synthetic,otp_en_1
+otp_en_1_19,text,This is Canara support. Share the OTP 407696 sent to your phone to stop a Rs 50000 debit.,en,scam,otp_fraud,synthetic,otp_en_1
+safe_debit_en_39,text,Rs 100000 debited from your ICICI A/c on 05-Dec. Available balance updated.,en,safe,none,synthetic,safe_debit_en
+safe_friend_hi_27,text,"Chaitaly, kal subah Bhagalpur pe milte hain, theek hai?",hinglish,safe,none,synthetic,safe_friend_hi
+job_en_1_36,text,Earn Rs 25000 daily from home! Just like videos. WhatsApp now: http://hdfc-kyc-update.click/login,en,scam,job_offer,synthetic,job_en_1
+lot_en_1_38,text,Congratulations Ekantika! You won Rs 25000 in lucky draw. Claim now: http://axis.secure-verify.xyz/923,en,scam,lottery,synthetic,lot_en_1
+kyc_hi_2_29,text,आपका PNB खाता आज बंद हो जाएगा। तुरंत KYC अपडेट करें: http://bit.ly/vCGHPiv,hi,scam,bank_kyc,synthetic,kyc_hi_2
+cour_hi_1_10,text,Aapka parcel ruka hai. Rs 99 fee bharein: http://axis.secure-verify.click/415,hinglish,scam,courier,synthetic,cour_hi_1
+safe_deliv_en_21,text,Your order has been shipped and will arrive by 04-Dec. Track in the official app.,en,safe,none,synthetic,safe_deliv_en
+cour_en_1_3,text,Your parcel is held. Pay Rs 25 customs fee to release: http://pnb-kyc-update.info/login,en,scam,courier,synthetic,cour_en_1
+lot_hi_2_10,text,बधाई हो Abhimanyu! आपने 5000 रुपये की लॉटरी जीती है। अभी क्लेम करें: http://hdfc-kyc-update.click/login,hi,scam,lottery,synthetic,lot_hi_2
+safe_friend_hi_30,text,"Samaksh, kal subah Bettiah pe milte hain, theek hai?",hinglish,safe,none,synthetic,safe_friend_hi
+cour_hi_1_24,text,Aapka parcel ruka hai. Rs 49 fee bharein: http://icici-kyc-update.online/login,hinglish,scam,courier,synthetic,cour_hi_1
+safe_deliv_en_17,text,Your order has been shipped and will arrive by 02-Dec. Track in the official app.,en,safe,none,synthetic,safe_deliv_en
+safe_otp_hi_12,text,331625 aapka Axis login OTP hai. Ise kisi ke saath share na karein.,hinglish,safe,none,synthetic,safe_otp_hi
+lot_en_1_0,text,Congratulations Abeer! You won Rs 100000 in lucky draw. Claim now: http://bit.ly/YgNOtHO,en,scam,lottery,synthetic,lot_en_1
+safe_otp_hi_15,text,826847 aapka Canara login OTP hai. Ise kisi ke saath share na karein.,hinglish,safe,none,synthetic,safe_otp_hi
+safe_debit_en_31,text,Rs 50000 debited from your SBI A/c on 01-Dec. Available balance updated.,en,safe,none,synthetic,safe_debit_en
+kyc_en_1_7,text,"Dear customer, your ICICI account will be blocked today. Update KYC now: http://icici-kyc-update.info/login",en,scam,bank_kyc,synthetic,kyc_en_1
+kyc_en_1_5,text,"Dear customer, your ICICI account will be blocked today. Update KYC now: http://icici-kyc-update.xyz/login",en,scam,bank_kyc,synthetic,kyc_en_1
+lot_hi_1_33,text,Badhai ho Kevin! Aapne Rs 25000 ki lottery jeeti hai. Claim karein: http://axis-kyc-update.online/login,hinglish,scam,lottery,synthetic,lot_hi_1
+otp_en_1_23,text,This is Axis support. Share the OTP 936020 sent to your phone to stop a Rs 50000 debit.,en,scam,otp_fraud,synthetic,otp_en_1
+job_en_1_18,text,Earn Rs 100000 daily from home! Just like videos. WhatsApp now: http://bit.ly/BEiJAbI,en,scam,job_offer,synthetic,job_en_1
+safe_otp_hi_36,text,255061 aapka SBI login OTP hai. Ise kisi ke saath share na karein.,hinglish,safe,none,synthetic,safe_otp_hi
+safe_friend_en_12,text,"Hi Samarth, are we meeting at Chinsurah at 6 pm today?",en,safe,none,synthetic,safe_friend_en
+otp_hi_1_10,text,"SBI se bol raha hun. Rs 25000 cut ho raha hai, rokne ke liye OTP 356773 batayein.",hinglish,scam,otp_fraud,synthetic,otp_hi_1
+kyc_hi_2_5,text,आपका SBI खाता आज बंद हो जाएगा। तुरंत KYC अपडेट करें: http://sbi-kyc-update.info/login,hi,scam,bank_kyc,synthetic,kyc_hi_2
+lot_hi_2_38,text,बधाई हो Om! आपने 100000 रुपये की लॉटरी जीती है। अभी क्लेम करें: http://bit.ly/qyoDmxT,hi,scam,lottery,synthetic,lot_hi_2
+safe_otp_en_8,text,435476 is your OTP for Canara login. Do not share it with anyone.,en,safe,none,synthetic,safe_otp_en
+otp_en_1_20,text,This is HDFC support. Share the OTP 517568 sent to your phone to stop a Rs 25000 debit.,en,scam,otp_fraud,synthetic,otp_en_1
+lot_en_1_17,text,Congratulations Krish! You won Rs 25000 in lucky draw. Claim now: http://sbi-kyc-update.top/login,en,scam,lottery,synthetic,lot_en_1
+job_en_1_35,text,Earn Rs 50000 daily from home! Just like videos. WhatsApp now: http://canara-kyc-update.info/login,en,scam,job_offer,synthetic,job_en_1
+kyc_hi_2_20,text,आपका Canara खाता आज बंद हो जाएगा। तुरंत KYC अपडेट करें: http://canara.secure-verify.xyz/969,hi,scam,bank_kyc,synthetic,kyc_hi_2
+safe_debit_en_29,text,Rs 25000 debited from your Canara A/c on 02-Dec. Available balance updated.,en,safe,none,synthetic,safe_debit_en
+safe_deliv_en_33,text,Your order has been shipped and will arrive by 06-Dec. Track in the official app.,en,safe,none,synthetic,safe_deliv_en
+safe_friend_en_3,text,"Hi Sachi, are we meeting at Aligarh at 6 pm today?",en,safe,none,synthetic,safe_friend_en
+cour_en_1_38,text,Your parcel is held. Pay Rs 25 customs fee to release: http://pnb-kyc-update.click/login,en,scam,courier,synthetic,cour_en_1
+cour_hi_1_30,text,Aapka parcel ruka hai. Rs 25 fee bharein: http://hdfc-kyc-update.online/login,hinglish,scam,courier,synthetic,cour_hi_1
+safe_otp_en_13,text,106687 is your OTP for PNB login. Do not share it with anyone.,en,safe,none,synthetic,safe_otp_en
+lot_hi_2_34,text,बधाई हो Gaurav! आपने 50000 रुपये की लॉटरी जीती है। अभी क्लेम करें: http://bit.ly/vdokhui,hi,scam,lottery,synthetic,lot_hi_2
+job_en_1_39,text,Earn Rs 100000 daily from home! Just like videos. WhatsApp now: http://hdfc-kyc-update.click/login,en,scam,job_offer,synthetic,job_en_1
