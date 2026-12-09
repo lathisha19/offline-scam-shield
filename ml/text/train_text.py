@@ -9,7 +9,7 @@ df = pd.read_csv("data/synthetic/text.csv")
 df["y"] = (df.label == "scam").astype(int)
 import re
 URL_RE = re.compile(r"https?://\S+|www\.\S+|bit\.ly/\S+")
-df["content"] = df["content"].apply(lambda t: URL_RE.sub(" <URL> ", t))
+df["content"] = df["content"].apply(lambda t: URL_RE.sub(" ", t))
 
 # Split by TEMPLATE: test messages come from templates the model never saw
 gss = GroupShuffleSplit(n_splits=1, test_size=0.2, random_state=42)
