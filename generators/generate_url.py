@@ -38,12 +38,15 @@ def make_bad():
 rows = []
 for i in range(400):
     url, cat = make_bad()
+    if random.random() < 0.4: url = url.replace("http://", "https://", 1)
     rows.append([url, "scam", cat, "synthetic"])
 
 for i in range(400):
     base = random.choice(SAFE)
     path = random.choice(["", "", "/about", "/contact", "/help", "/products", "/news"])
-    rows.append([base + path, "safe", "none", "synthetic"])
+    u = base + path
+    if random.random() < 0.25: u = u.replace("https://", "http://", 1)
+    rows.append([u, "safe", "none", "synthetic"])
 
 random.shuffle(rows)
 with open("data/synthetic/url.csv", "w", newline="", encoding="utf-8") as f:
