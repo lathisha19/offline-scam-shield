@@ -13,6 +13,7 @@ All detection (text model, URL model, risk score, voice alerts) runs on the phon
 - Call alerts based on the caller's number (blocklist and number patterns)
 - Follow-up actions: call 1930, report at cybercrime.gov.in
 - Login with mobile number and OTP (demo mode)
+- Download the Android App : https://github.com/lathisha19/offline-scam-shield/releases/tag/v1.0
 
 ## How it works
 Message -> remove links -> text model (TF-IDF character n-grams + logistic regression)
