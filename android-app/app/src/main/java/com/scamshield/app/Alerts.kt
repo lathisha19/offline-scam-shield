@@ -2,6 +2,7 @@ package com.scamshield.app
 
 
 
+import android.media.AudioAttributes
 import android.app.NotificationChannel
 import android.app.NotificationManager
 import android.app.PendingIntent
@@ -78,7 +79,15 @@ object Alerts {
                 @Deprecated("Deprecated in Java")
                 override fun onError(id: String?) { engine.shutdown() }
             })
-            engine.speak(texts[useLang] ?: texts["en"]!!, TextToSpeech.QUEUE_FLUSH, null, "alert")
+            engine.setAudioAttributes(
+                AudioAttributes.Builder()
+                    .setUsage(AudioAttributes.USAGE_ALARM)
+                    .setContentType(AudioAttributes.CONTENT_TYPE_SPEECH)
+                    .build()
+            )
+            android.os.Handler(android.os.Looper.getMainLooper()).postDelayed({
+                engine.speak(texts[useLang] ?: texts["en"]!!, TextToSpeech.QUEUE_FLUSH, null, "alert")
+            }, 1500)
         }
     }
 }
