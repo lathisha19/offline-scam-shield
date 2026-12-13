@@ -1,9 +1,10 @@
 package com.scamshield.app
-
+import android.Manifest
 import android.os.Bundle
+import androidx.activity.compose.setContent
+import androidx.activity.result.contract.ActivityResultContracts
 import android.speech.tts.TextToSpeech
 import androidx.activity.ComponentActivity
-import androidx.activity.compose.setContent
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
@@ -62,6 +63,9 @@ class MainActivity : ComponentActivity() {
         super.onCreate(savedInstanceState)
         Scorer.load(this)
         tts = TextToSpeech(this) { }
+        val ctx = this
+        registerForActivityResult(ActivityResultContracts.RequestMultiplePermissions()) { }
+            .launch(arrayOf(Manifest.permission.RECEIVE_SMS, Manifest.permission.POST_NOTIFICATIONS))
 
         setContent {
             MaterialTheme {
@@ -79,6 +83,18 @@ class MainActivity : ComponentActivity() {
                     Text("Offline Scam Shield", fontSize = 24.sp, fontWeight = FontWeight.Bold)
                     Text("Works without internet", fontSize = 13.sp)
                     Spacer(Modifier.height(12.dp))
+                    var auto by remember { mutableStateOf(Prefs.sp(ctx).getBoolean("auto", true)) }
+                    var autoVoice by remember { mutableStateOf(Prefs.sp(ctx).getBoolean("voice", true)) }
+                    Row {
+                        Switch(checked = auto, onCheckedChange = { auto = it; Prefs.sp(ctx).edit().putBoolean("auto", it).apply() })
+                        Text("  Auto-check incoming SMS", Modifier.align(androidx.compose.ui.Alignment.CenterVertically))
+                    }
+                    Row {
+                        Switch(checked = autoVoice, onCheckedChange = { autoVoice = it; Prefs.sp(ctx).edit().putBoolean("voice", it).apply() })
+                        Text("  Voice alert for high-risk SMS", Modifier.align(androidx.compose.ui.Alignment.CenterVertically))
+                    }
+                    Spacer(Modifier.height(12.dp))
+
                     OutlinedTextField(
                         value = msg, onValueChange = { msg = it },
                         label = { Text("Paste the message here") },
