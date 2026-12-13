@@ -61,7 +61,7 @@ object Alerts {
         nm.notify(id, n)
     }
 
-    fun speak(ctx: Context, lang: String) {
+    fun speak(ctx: Context, lang: String, texts: Map<String, String> = SHORT) {
         val app = ctx.applicationContext
         var t: TextToSpeech? = null
         t = TextToSpeech(app) { status ->
@@ -78,7 +78,7 @@ object Alerts {
                 @Deprecated("Deprecated in Java")
                 override fun onError(id: String?) { engine.shutdown() }
             })
-            engine.speak(SHORT[useLang], TextToSpeech.QUEUE_FLUSH, null, "alert")
+            engine.speak(texts[useLang] ?: texts["en"]!!, TextToSpeech.QUEUE_FLUSH, null, "alert")
         }
     }
 }

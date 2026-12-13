@@ -1,5 +1,7 @@
 package com.scamshield.app
 
+import android.app.role.RoleManager
+import android.os.Build
 import android.Manifest
 import android.app.NotificationChannel
 import android.app.NotificationManager
@@ -125,6 +127,16 @@ class MainActivity : ComponentActivity() {
         tts = TextToSpeech(this) { }
         registerForActivityResult(ActivityResultContracts.RequestMultiplePermissions()) { }
             .launch(arrayOf(Manifest.permission.RECEIVE_SMS, Manifest.permission.POST_NOTIFICATIONS))
+        if (Build.VERSION.SDK_INT >= 29) {
+            val rm = getSystemService(RoleManager::class.java)
+            if (rm.isRoleAvailable(RoleManager.ROLE_CALL_SCREENING) && !rm.isRoleHeld(RoleManager.ROLE_CALL_SCREENING)) {
+                registerForActivityResult(ActivityResultContracts.StartActivityForResult()) { }
+                    .launch(rm.createRequestRoleIntent(RoleManager.ROLE_CALL_SCREENING))
+            }
+        }
+
+
+
         setContent { MaterialTheme { App() } }
     }
 
